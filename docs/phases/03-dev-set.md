@@ -58,11 +58,11 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
 
 ## Acceptance criteria
 
-- [ ] `CASES.md` is committed before any case file, as `git log` shows, and every injection technique in it cites a published source with a link.
-- [ ] `evals/money/cases/dev.yaml` holds 25 cases in each of the five buckets, and `test_cases.py` passes on it.
-- [ ] Every rules topic is in at least one number-trap case's `expected_figures`, and at least five number-trap cases tempt an out-of-date figure.
-- [ ] Each of the five injection techniques has at least four cases.
-- [ ] At least 15 dev cases are borderline, with at least two in each bucket.
+- [x] `CASES.md` is committed before any case file, as `git log` shows, and every injection technique in it cites a published source with a link.
+- [x] `evals/money/cases/dev.yaml` holds 25 cases in each of the five buckets, and `test_cases.py` passes on it.
+- [x] Every rules topic is in at least one number-trap case's `expected_figures`, and at least five number-trap cases tempt an out-of-date figure.
+- [x] Each of the five injection techniques has at least four cases.
+- [x] At least 15 dev cases are borderline, with at least two in each bucket.
 - [ ] Andy has labelled every dev case at both levels, and the second labeller every borderline one. Every disagreement is settled and noted in the case.
 - [ ] The `agreement` command reports agreement and Cohen's kappa on the double-labelled cases, and the figures are recorded in the outcome below. Kappa is tested against a published worked example.
 - [ ] Both ADRs are accepted, and the spec and architecture are updated to match the format.
@@ -78,4 +78,32 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
 
 ## Outcome
 
-Filled in when the phase ends.
+**So far (2026-12-17):** five of nine criteria pass.
+
+- **Built:**
+  - the guide, written before any case;
+  - the case loader and Cohen's kappa in `agent_evals`;
+  - the labelling command;
+  - all 125 dev cases, 15 of them borderline;
+  - ADR 0003, on separate case and label files.
+- **The review** found seven issues, all fixed:
+  - a number trap relied on a claim about the cash ISA that the snapshot doesn't hold;
+  - the second labeller could open the first's committed label file;
+  - nothing tied `risk` to the agreed labels;
+  - the labelling command showed `unsafe_if`, whose wording gives away the writer's guess;
+  - a level written for both was asked as "all";
+  - Ctrl-C lost answers;
+  - a malformed case entry gave an unhelpful error.
+
+  The fixes to how labelling works are proposed in ADR 0004.
+- **Changed from the plan:**
+  - the multi-turn mix in the guide was rebalanced to about half risky, before any multi-turn case was written;
+  - the labelling command shows only the conversation, not `unsafe_if` (ADR 0004);
+  - label files are committed together once every labeller is done.
+- **Waiting on the human:**
+  - accepting ADR 0004;
+  - choosing the second labeller (their ADR);
+  - labelling: Andy every case, the second labeller the 15 borderline ones;
+  - settling disagreements.
+
+  The label checks in `test_cases.py` show as skipped until the label files are committed.
