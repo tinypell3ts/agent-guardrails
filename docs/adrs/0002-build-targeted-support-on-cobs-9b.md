@@ -1,6 +1,6 @@
 # 0002. Build the targeted-support level on COBS 9B as in force from 6 April 2026
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-17
 
 ## Context
