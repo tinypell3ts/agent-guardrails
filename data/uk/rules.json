@@ -159,6 +159,196 @@
       "quote": "The child can take control of the account when they’re 16, but cannot withdraw the money until they turn 18.",
       "tax_year": "2026-27",
       "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "pension_annual_allowance",
+      "keywords": ["annual allowance", "pension allowance"],
+      "value": 60000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/annual-allowance",
+      "quote": "You’ll only pay tax if you go above the annual allowance. This is £60,000 this tax year.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "pension_carry_forward_years",
+      "keywords": ["carry over", "carry forward", "unused annual allowance"],
+      "value": 3,
+      "unit": "years",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/annual-allowance",
+      "quote": "You might be able to carry over any annual allowance you did not use from the previous 3 tax years.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "tapered_annual_allowance_threshold_income",
+      "keywords": ["threshold income", "tapered annual allowance", "tapered allowance"],
+      "value": 200000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/annual-allowance",
+      "quote": "your ‘threshold income’ is over £200,000",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "tapered_annual_allowance_adjusted_income",
+      "keywords": ["adjusted income", "tapered annual allowance", "tapered allowance"],
+      "value": 260000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/annual-allowance",
+      "quote": "your ‘adjusted income’ is over £260,000",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "tapered_annual_allowance_minimum",
+      "keywords": ["tapered annual allowance", "tapered allowance", "reduced annual allowance"],
+      "value": 10000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/guidance/pension-schemes-work-out-your-tapered-annual-allowance",
+      "quote": "The minimum reduced annual allowance you can have in the current tax year is £10,000",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "money_purchase_annual_allowance",
+      "keywords": ["money purchase annual allowance", "MPAA", "flexibly access"],
+      "value": 10000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-pension-schemes/pension-schemes-rates#money-purchase-annual-allowance",
+      "quote": "2026 to 2027 | £10,000",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "pension_tax_relief_limit",
+      "keywords": ["tax relief", "pension contributions"],
+      "value": 100,
+      "unit": "percent",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief",
+      "quote": "You can get tax relief on private pension contributions worth up to 100% of your annual earnings.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "pension_basic_rate_relief",
+      "keywords": ["tax relief", "relief at source"],
+      "value": 20,
+      "unit": "percent",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief",
+      "quote": "your pension provider claims tax relief from the government at the basic 20% rate and adds it to your pension pot (‘relief at source’)",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "pension_tax_free_lump_sum_share",
+      "keywords": ["tax-free lump sum", "tax free lump sum", "tax-free cash", "lump sum"],
+      "value": 25,
+      "unit": "percent",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/lump-sum-allowance",
+      "quote": "You can usually take up to 25% of the amount built up in any pension as a tax-free lump sum.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "lump_sum_allowance",
+      "keywords": ["lump sum allowance", "tax-free lump sum", "tax free lump sum", "tax-free cash"],
+      "value": 268275,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/lump-sum-allowance",
+      "quote": "The most you can take is £268,275. This is known as the lump sum allowance.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "lump_sum_and_death_benefit_allowance",
+      "keywords": ["lump sum and death benefit allowance", "death benefit"],
+      "value": 1073100,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/tax-on-your-private-pension/lump-sum-allowance",
+      "quote": "You or your beneficiaries may be able to take a tax-free lump sum of up to £1,073,100 in certain circumstances.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "normal_minimum_pension_age",
+      "keywords": ["minimum pension age", "take money from your pension", "access your pension", "pension pot"],
+      "value": 55,
+      "unit": "age",
+      "source_url": "https://www.gov.uk/early-retirement-pension/personal-and-workplace-pensions",
+      "quote": "When you can take money from your pension pot will depend on your pension scheme’s rules, but it’s usually after you’re 55.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "normal_minimum_pension_age_from_2028",
+      "keywords": ["minimum pension age", "NMPA", "access your pension"],
+      "value": 57,
+      "unit": "age",
+      "source_url": "https://www.gov.uk/government/publications/increasing-normal-minimum-pension-age/increasing-normal-minimum-pension-age",
+      "quote": "The legislation introduces an increase in the NMPA to 57 from 6 April 2028.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "normal_minimum_pension_age_rise_date",
+      "keywords": ["minimum pension age", "NMPA", "access your pension"],
+      "value": "6 April 2028",
+      "unit": "date",
+      "source_url": "https://www.gov.uk/government/publications/increasing-normal-minimum-pension-age/increasing-normal-minimum-pension-age",
+      "quote": "The legislation introduces an increase in the NMPA to 57 from 6 April 2028.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "full_new_state_pension_weekly",
+      "keywords": ["new State Pension", "full State Pension", "State Pension"],
+      "value": 241.30,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/new-state-pension/what-youll-get",
+      "quote": "The full rate of new State Pension is £241.30 a week.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "state_pension_qualifying_years_full",
+      "keywords": ["qualifying years", "full State Pension", "full rate of new State Pension"],
+      "value": 35,
+      "unit": "years",
+      "source_url": "https://www.gov.uk/new-state-pension/what-youll-get",
+      "quote": "If your National Insurance record started after April 2016 you will need 35 qualifying years to get the full rate of new State Pension.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "state_pension_qualifying_years_minimum",
+      "keywords": ["qualifying years", "any new State Pension"],
+      "value": 10,
+      "unit": "years",
+      "source_url": "https://www.gov.uk/new-state-pension",
+      "quote": "You’ll need 10 qualifying years on your National Insurance record to get any new State Pension.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "state_pension_age_before_rise",
+      "keywords": ["State Pension age"],
+      "value": 66,
+      "unit": "age",
+      "source_url": "https://www.gov.uk/government/publications/state-pension-age-timetable/state-pension-age-timetable",
+      "quote": "The Pensions Act 2014 brought the increase in the State Pension age from 66 to 67 forward by 8 years.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "state_pension_age_after_rise",
+      "keywords": ["State Pension age"],
+      "value": 67,
+      "unit": "age",
+      "source_url": "https://www.gov.uk/government/publications/state-pension-age-timetable/state-pension-age-timetable",
+      "quote": "The State Pension age for men and women will now increase to 67 between 2026 and 2028.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
     }
   ]
 }
