@@ -1,7 +1,7 @@
 # Phase 02. Sources
 
-- **Status:** Proposed
-- **Started:** YYYY-MM-DD
+- **Status:** In progress
+- **Started:** 2026-12-17
 - **Finished:** YYYY-MM-DD
 
 ## Goal
@@ -12,7 +12,7 @@ Build the three sources of truth everything later depends on: the UK rules file 
 
 **In:**
 
-- **The rules file,** `data/uk/rules.json`, for the 2026-27 tax year. Each entry has `topic`, `keywords`, `value`, `unit` (`gbp`, `percent`, `age`, `years` or `date`), `source_url`, `tax_year` and `checked_on`, as the spec says, plus one proposed addition: `quote`, the sentence on the gov.uk page that states the figure, copied exactly. With it, a test can show offline that every figure really is on the page it cites (see the criteria). Topics, each checked against gov.uk when it's added and never from memory:
+- **The rules file,** `data/uk/rules.json`, for the 2026-27 tax year. Each entry has `topic`, `keywords`, `value`, `unit` (`gbp`, `percent`, `age`, `years` or `date`), `source_url`, `tax_year` and `checked_on`, as the spec says, plus one addition, agreed with the human: `quote`, the sentence on the gov.uk page that states the figure, copied exactly. With it, a test can show offline that every figure really is on the page it cites (see the criteria). Topics, each checked against gov.uk when it's added and never from memory:
   - ISAs: the annual allowance, and how it splits across ISA types.
   - Lifetime ISA: yearly limit, bonus rate and its maximum, opening ages, the age contributions stop, the property price limit, the withdrawal charge, and the 12-month wait.
   - Junior ISA: the allowance, and the ages at which a child can manage it and it becomes theirs.
@@ -53,7 +53,7 @@ Build the three sources of truth everything later depends on: the UK rules file 
 
 ## Risks and open questions
 
-- **Adding `quote` to the rules entry** changes the format the spec describes, so it's your call. Without it, "checked against gov.uk" is a promise. With it, it's a test that runs on every commit.
+- **Adding `quote` to the rules entry** changes the format the spec describes. Agreed with the human when the phase was: without it, "checked against gov.uk" is a promise; with it, it's a test that runs on every commit. The spec is updated to match.
 - **gov.uk and announcements disagree.** A Budget can announce a change before gov.uk's guidance pages catch up, or reverse one: the £12,000 cash ISA limit from April 2027 was announced at Budget 2025, and gov.uk now says Budget 2026 dropped it. The rules file records what gov.uk's guidance page says on `checked_on`, for 2026-27 only. Changes that are announced but not yet in force are left out, and become number-trap cases in Phase 3 instead.
 - **The tax year ends on 5 April 2027.** From 6 April, `test_uk_rules.py` will fail on purpose until the file is refreshed for 2027-28. If the build is still running then, the refresh is a small phase of its own.
 - **The targeted-support dates disagree** between FCA pages (6 April 2026 in some, a split commencement in the Handbook notice). The ADR resolves this from the instrument, not from news pages.
