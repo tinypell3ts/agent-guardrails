@@ -9,7 +9,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | Working rules (`AGENTS.md`), spec, templates, this doc, security doc | Built |
 | `uv` workspace and four empty packages | Built |
 | Check command, with a coverage floor per package | Built |
-| CI on push | Planned (skeleton phase) |
+| CI on push (the check command) | Built |
 | Fake ADK model for offline tests | Built |
 | UK rules file and gov.uk snapshot | Planned |
 | Policy files for `guidance` and `targeted_support` | Planned |

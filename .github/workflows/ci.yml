@@ -1,0 +1,35 @@
+# The check command on every push to main. Commits go straight to main,
+# so this runs after the push: it can't stop a commit landing, but it
+# says at once when one isn't green. Later jobs (mutation, container,
+# Terraform, alert rules, the eval gate, deploy) are added with the code
+# they check.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Actions are pinned to a commit, not a tag, so they can't change underneath us.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+      - name: Install
+        run: uv sync --locked
+      - name: Check
+        run: scripts/check.sh

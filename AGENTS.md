@@ -84,6 +84,7 @@ Current:
 ├── uv.lock
 ├── .python-version      # 3.12
 ├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor)
+├── .github/workflows/   # ci.yml: the check command on every push to main
 ├── tests/               # offline tests for the whole workspace; conftest.py blocks the network, fakes.py has the fake ADK model
 ├── packages/            # each with its own pyproject.toml and CHANGELOG.md, code under src/<name>/
 │   ├── agent_guardrails/   # generic guardrail library (empty so far)
