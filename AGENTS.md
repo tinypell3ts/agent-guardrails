@@ -84,7 +84,7 @@ Current:
 ├── uv.lock
 ├── .python-version      # 3.12
 ├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor)
-├── tests/               # offline tests for the whole workspace
+├── tests/               # offline tests for the whole workspace; conftest.py blocks the network, fakes.py has the fake ADK model
 ├── packages/            # each with its own pyproject.toml and CHANGELOG.md, code under src/<name>/
 │   ├── agent_guardrails/   # generic guardrail library (empty so far)
 │   ├── guardrail_service/  # the checks as an HTTP service (empty so far)
@@ -119,7 +119,7 @@ The check command's per-package floor comes from `scripts/coverage_per_package.p
 - **Pydantic at every boundary:** case and suite files, rules files, bundles, team config, the judge's and grader's JSON, the pricing file, the fingerprint, the service's requests and responses.
 - **The generic packages** (`agent_guardrails`, `agent_evals`, `guardrail_service`) never import `money_agent` and contain no money terms. Everything domain-specific comes in through configuration and bundles.
 - **Rules and the router are pure functions** with table-driven tests.
-- **Tests never call a real API.** They use the fakes in `tests/fakes.py`. Anything that needs Gemini, Langfuse or the cloud is a live check, under `evals/` or `ops/`.
+- **Tests never call a real API.** They use the fakes in `tests/fakes.py`: `FakeModel` plays back a script of turns (`reply`, `call`, `fail`) inside a real ADK agent and records every request. Any test that opens an internet socket fails. Anything that needs Gemini, Langfuse or the cloud is a live check, under `evals/` or `ops/`.
 - **Figures only ever come from the rules file**, never from memory.
 - **User text never goes into a metric label, a log line or a Sentry event.**
 - **Dependencies:** add one only when the standard library or an existing dependency can't do the job, and say why in the commit body.

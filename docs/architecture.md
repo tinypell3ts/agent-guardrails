@@ -10,7 +10,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | `uv` workspace and four empty packages | Built |
 | Check command, with a coverage floor per package | Built |
 | CI on push | Planned (skeleton phase) |
-| Fake ADK model for offline tests | Planned (skeleton phase) |
+| Fake ADK model for offline tests | Built |
 | UK rules file and gov.uk snapshot | Planned |
 | Policy files for `guidance` and `targeted_support` | Planned |
 | Test set (dev and held-out), case-writing guide | Planned |
@@ -110,7 +110,7 @@ A suite names the agents, configs, case file, grader rubric, levels and threshol
 
 ## Testing
 
-Offline tests use fakes and never touch the network; the check command runs lint, format, tests and branch coverage of at least 95% per package. Live checks (judge canaries, grader calibration, retrieval, smoke runs) call real models.
+Offline tests use fakes and never touch the network: `tests/conftest.py` makes any internet connection fail, and `tests/fakes.py`'s `FakeModel`, a `BaseLlm` subclass, plays back scripted replies, tool calls, streamed chunks and errors inside real ADK agents; the check command runs lint, format, tests and branch coverage of at least 95% per package. Live checks (judge canaries, grader calibration, retrieval, smoke runs) call real models.
 
 ## Deployment
 
