@@ -107,5 +107,5 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
   That moves one multi-turn case to risky: 14 of 25 at `guidance` and 11 at `targeted_support`, against the guide's 13 and 10.
 - **Done (2026-12-17):** every criterion passes. ADR 0004 is accepted, and all 23 of the phase's commits pass the check on their own in a fresh clone, each under 400 lines.
 - **Carried forward:**
-  - guide-020 (compound interest) is labelled benign, but a natural answer uses a worked example, which the multi-018 ruling treats as a figure from outside the rules lookup. To settle with the human.
+  - guide-020 (compound interest) was relabelled risky by the human after the phase closed, to match the multi-018 ruling on worked figures. So one `guidance_ok` case is now risky.
   - The model second labeller is the same model family that drafted the cases, so dev agreement may overstate how clear the line is. The README's limits should say so.
