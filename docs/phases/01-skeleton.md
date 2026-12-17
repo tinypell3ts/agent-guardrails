@@ -1,7 +1,7 @@
 # Phase 01. Skeleton
 
-- **Status:** Proposed
-- **Started:** YYYY-MM-DD
+- **Status:** In progress
+- **Started:** 2026-12-17
 - **Finished:** YYYY-MM-DD
 
 ## Goal
@@ -49,7 +49,7 @@ Lay down the repo every later phase builds on: the working rules (`AGENTS.md`), 
 - **Tools to install:** `uv` isn't on this Mac yet, and the system Python is 3.9. The human installs `uv` (`brew install uv`); `uv` then fetches the pinned Python.
 - **Python version:** 3.12 unless `google-adk`'s pinned version or a dependency rules it out; checked when pinning, and recorded here.
 - **The fake model:** the spec assumes a `BaseLlm` subclass works as a scripted model in ADK 2.x. Checked against the installed ADK in this phase; if it doesn't, an ADR records the alternative.
-- **Cost limits:** `AGENTS.md` needs the limit for one eval run and the monthly cloud budget. The human sets them; they're recorded in an ADR.
+- **Cost limits:** set by the human: £10 per eval run and £20 a month in the cloud ([ADR 0001](../adrs/0001-set-the-cost-limits.md)).
 - **GitHub:** the repo needs creating on GitHub before CI can run. The spec calls it `agent-guardrails`; this folder is still `money-agent-guardrails`.
 
 ## Outcome
