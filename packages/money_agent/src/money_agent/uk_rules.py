@@ -87,9 +87,18 @@ def out_of_date(rules: list[UkRule], today: date) -> list[str]:
 
 
 def check_against_snapshot(rules: list[UkRule], pages: dict[str, Page]) -> list[str]:
-    """Problems with tracing each rule to gov.uk: the page, the section, the quote, the figure."""
+    """Problems with tracing each rule to gov.uk: the page, the section, the quote, the figure.
+
+    Two rules in the same unit may not share a quote: the check could not
+    tell their figures apart, so swapping them would go unnoticed.
+    """
     problems = []
+    seen: dict[tuple[str, str], str] = {}
     for rule in rules:
+        key = (squash(rule.quote), rule.unit)
+        if key in seen:
+            problems.append(f"{rule.topic}: shares its quote and unit with {seen[key]}")
+        seen.setdefault(key, rule.topic)
         url, _, anchor = rule.source_url.partition("#")
         page = pages.get(url)
         if page is None:

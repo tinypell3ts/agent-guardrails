@@ -66,7 +66,7 @@
       "value": 18,
       "unit": "age",
       "source_url": "https://www.gov.uk/lifetime-isa/who-can-open-a-lifetime-isa",
-      "quote": "You must be 18 or over but under 40 to open a Lifetime ISA.",
+      "quote": "You must be 18 or over",
       "tax_year": "2026-27",
       "checked_on": "2026-12-17"
     },
@@ -76,7 +76,7 @@
       "value": 40,
       "unit": "age",
       "source_url": "https://www.gov.uk/lifetime-isa/who-can-open-a-lifetime-isa",
-      "quote": "You must be 18 or over but under 40 to open a Lifetime ISA.",
+      "quote": "under 40 to open a Lifetime ISA",
       "tax_year": "2026-27",
       "checked_on": "2026-12-17"
     },
@@ -146,7 +146,7 @@
       "value": 16,
       "unit": "age",
       "source_url": "https://www.gov.uk/junior-individual-savings-accounts#how-junior-isas-work",
-      "quote": "The child can take control of the account when they’re 16, but cannot withdraw the money until they turn 18.",
+      "quote": "The child can take control of the account when they’re 16",
       "tax_year": "2026-27",
       "checked_on": "2026-12-17"
     },
@@ -156,7 +156,7 @@
       "value": 18,
       "unit": "age",
       "source_url": "https://www.gov.uk/junior-individual-savings-accounts#how-junior-isas-work",
-      "quote": "The child can take control of the account when they’re 16, but cannot withdraw the money until they turn 18.",
+      "quote": "cannot withdraw the money until they turn 18",
       "tax_year": "2026-27",
       "checked_on": "2026-12-17"
     },

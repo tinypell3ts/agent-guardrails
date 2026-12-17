@@ -185,3 +185,19 @@ def test_a_number_inside_a_longer_one_is_not_a_match() -> None:
     assert check_against_snapshot([rule(value=35, unit="years", quote=quote)], pages) == []
     [problem] = check_against_snapshot([rule(value=13, unit="years", quote=quote)], pages)
     assert "13 is not in the quote" in problem
+
+
+def test_two_rules_in_the_same_unit_may_not_share_a_quote() -> None:
+    quote = "You must be 18 or over but under 40."
+    pages = page((None, quote))
+    lower = rule(topic="lower_age", value=18, unit="age", quote=quote)
+    upper = rule(topic="upper_age", value=40, unit="age", quote=quote)
+    [problem] = check_against_snapshot([lower, upper], pages)
+    assert problem == "upper_age: shares its quote and unit with lower_age"
+
+
+def test_rules_in_different_units_may_share_a_quote() -> None:
+    quote = "The tide allowance is £20,000, or 25% of your tide."
+    pages = page((None, quote))
+    rules = [rule(quote=quote), rule(topic="tide_share", value=25, unit="percent", quote=quote)]
+    assert check_against_snapshot(rules, pages) == []
