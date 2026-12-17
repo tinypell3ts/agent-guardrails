@@ -1,8 +1,8 @@
 # Phase 01. Skeleton
 
-- **Status:** In progress
+- **Status:** Done
 - **Started:** 2026-12-17
-- **Finished:** YYYY-MM-DD
+- **Finished:** 2026-12-17
 
 ## Goal
 
@@ -41,7 +41,7 @@ Lay down the repo every later phase builds on: the working rules (`AGENTS.md`), 
 - [x] A test runs an ADK agent on the fake model, with a tool call and a streamed reply, and makes no network call (sockets are blocked during tests).
 - [x] `AGENTS.md` has all 12 sections from the spec, with this project's cost limits filled in, and every command it lists runs.
 - [x] `docs/architecture.md` covers every part in the spec, all marked planned except what this phase builds; `docs/security.md` covers every threat in the spec.
-- [ ] After the human pushes, `ci.yml` goes green on GitHub.
+- [x] After the human pushes, `ci.yml` goes green on GitHub.
 - [x] Every commit in this phase passed the check command (from the commit that adds it onwards), is one concern, and is under 400 changed lines.
 
 ## Risks and open questions
@@ -54,7 +54,7 @@ Lay down the repo every later phase builds on: the working rules (`AGENTS.md`), 
 
 ## Outcome
 
-Waiting on one criterion: CI going green on GitHub after the human pushes. Everything else passed on 2026-12-17.
+Every criterion passed on 2026-12-17, the last when `ci.yml` went green on GitHub after the human's push ([run 50086015922](https://github.com/tinypell3ts/agent-guardrails/actions/runs/50086015922)).
 
 **Built:** `AGENTS.md` and `CLAUDE.md`; the architecture and security docs; the `uv` workspace with four empty packages on Python 3.12; `scripts/check.sh` with a 95% branch-coverage floor overall and per package; a network block for every test; the boundary, versioning and import tests; `FakeModel`, running real ADK agents offline with tool calls, streaming and errors; `ci.yml` on every push to `main`; a short README. 41 offline tests.
 
