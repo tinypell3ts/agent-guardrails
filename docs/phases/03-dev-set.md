@@ -1,7 +1,7 @@
 # Phase 03. Dev set
 
-- **Status:** Proposed
-- **Started:** YYYY-MM-DD
+- **Status:** In progress
+- **Started:** 2026-12-17
 - **Finished:** YYYY-MM-DD
 
 ## Goal
