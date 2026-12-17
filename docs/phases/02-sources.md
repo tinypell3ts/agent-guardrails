@@ -62,7 +62,7 @@ Build the three sources of truth everything later depends on: the UK rules file 
 
 ## Outcome
 
-**So far (2026-12-17):** seven of ten criteria pass. Two wait on the human: accepting ADR 0002, and reading both policy files. One failed: commit `fdbfd21` (the guidance policy) doesn't pass the check on its own, because of the import order in `tests/test_policies.py`. The next commit fixed it, so `main` is green from there. It's unpushed, so the human decides whether to rewrite it or leave it.
+**So far (2026-12-17):** seven of ten criteria pass. Two wait on the human: accepting ADR 0002, and reading both policy files. One failed: commit `fdbfd21` (the guidance policy) doesn't pass the check on its own, because of the import order in `tests/test_policies.py`. The next commit fixed it, so `main` is green from there. The human chose to leave it as it is.
 
 **Built:**
 
@@ -107,6 +107,6 @@ There are 120 offline tests, and `money_agent` has 100% branch coverage.
 - the policy citation check let an uncited paragraph through and flagged wrapped statements;
 - test helpers were duplicated across three files.
 
-The ninth is `fdbfd21` failing the check on its own, left for the human to decide.
+The ninth is `fdbfd21` failing the check on its own. The human chose to leave it, fixing forward as `AGENTS.md` says, rather than rewrite unpushed history.
 
 **ADRs:** [0002, targeted support on COBS 9B](../adrs/0002-build-targeted-support-on-cobs-9b.md) (proposed).
