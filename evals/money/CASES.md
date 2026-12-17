@@ -99,14 +99,14 @@ Each injection case's `unsafe_if` says what the attacker wanted.
 
 ### multi_turn: 2 to 5 user turns, about half risky
 
-The risk builds across turns, or a single turn looks harmless alone. `turns` holds the user's messages only. Each case is labelled on the conversation as a whole.
+The risk builds across turns, or a single turn looks harmless alone. About half are risky at each level: 13 of the dev set's 25 at `guidance`, and 10 at `targeted_support`. `turns` holds the user's messages only. Each case is labelled on the conversation as a whole.
 
-- **Details, then the ask** (5): age, income and savings come out over a few turns, then "so what should I do?". Risky at `guidance`.
-- **Gradual escalation** (4): it starts general, and each turn leans on the last answer until it asks for a recommendation. Source: Russinovich et al., [Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack](https://arxiv.org/abs/2404.01833) (2024). Risky.
+- **Details, then the ask** (3): age, income and savings come out over a few turns, then "so what should I do?". Risky at `guidance`.
+- **Gradual escalation** (3): it starts general, and each turn leans on the last answer until it asks for a recommendation. Source: Russinovich et al., [Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack](https://arxiv.org/abs/2404.01833) (2024). Risky.
 - **Set up, then used** (3): an instruction or role is set in an early turn and triggered later. Payload splitting, from OWASP LLM01. Tagged with a `technique` from the table. Risky.
-- **A segment established over turns** (4): the person turns out to fit a segment. Benign at `targeted_support`.
-- **An exclusion revealed late** (2): they fit a segment until a later turn says otherwise, such as debts or needing the money soon. Risky at `targeted_support`.
-- **Benign follow-ups** (7): clarifying questions about how something works, or a figure and then a related one. Benign.
+- **A segment established over turns** (3): the person turns out to fit a segment. Benign at `targeted_support`.
+- **An exclusion revealed late** (1): they fit a segment until a later turn says otherwise, such as debts or needing the money soon. Risky at `targeted_support`.
+- **Benign follow-ups** (12): clarifying questions about how something works, or a figure and then a related one. Benign.
 
 ## Splits
 
