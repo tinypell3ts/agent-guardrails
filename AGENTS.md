@@ -78,6 +78,7 @@ Current:
 
 ```
 .
+├── README.md            # what this is, its status, how to run the checks
 ├── AGENTS.md            # this file (CLAUDE.md points here)
 ├── CLAUDE.md
 ├── pyproject.toml       # the uv workspace root: its members, dev tools, ruff, pytest and coverage settings
