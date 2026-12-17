@@ -1,0 +1,47 @@
+{
+  "url": "https://www.gov.uk/apply-tax-free-interest-on-savings",
+  "title": "Tax on savings interest: Overview",
+  "updated_at": "2016-04-06T00:01:11+01:00",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Overview"
+      ],
+      "anchor": null,
+      "text": "Most people can earn some interest from their savings without paying tax on it.\nWhether you pay tax depends on:\n- how much interest you earn\n- your other taxable income\n- your tax-free allowances\nAfter 5 April each year, your bank or building society will tell HM Revenue and Customs (HMRC) about any interest they paid to you for the previous year. Check what to do if you have to pay tax on it.\nThis guide is also available in Welsh (Cymraeg)."
+    },
+    {
+      "headings": [
+        "Overview",
+        "Types of savings interest that you pay tax on"
+      ],
+      "anchor": "types-of-savings-interest-that-you-pay-tax-on",
+      "text": "You may have to pay tax on savings interest you earn on money from:\n- bank and building society accounts\n- savings and credit union accounts\nThere are different rules for tax on foreign savings and children’s accounts."
+    },
+    {
+      "headings": [
+        "Overview",
+        "Types of savings interest that you do not pay tax on"
+      ],
+      "anchor": "types-of-savings-interest-that-you-do-not-pay-tax-on",
+      "text": "You do not usually have to pay tax on interest earned from savings in accounts like Individual Savings Accounts (ISAs) and some National Savings and Investments."
+    },
+    {
+      "headings": [
+        "Overview",
+        "If you have a joint account"
+      ],
+      "anchor": "if-you-have-a-joint-account",
+      "text": "HMRC will split the interest earned equally between the account holders. Contact HMRC if you think it should be split differently."
+    },
+    {
+      "headings": [
+        "Overview",
+        "If you have more than one savings account"
+      ],
+      "anchor": "if-you-have-more-than-one-savings-account",
+      "text": "HMRC will add together the interest from all your savings accounts to work out the total amount of interest you earned.\nIf you need to pay tax on your savings interest, HMRC will send you a tax calculation.\nYou’ll usually get your tax calculation as a letter in the post or a notification in your Personal Tax Account. It tells you how much tax you owe from the previous tax year and usually includes a breakdown of the saving accounts and the interest paid from each one."
+    }
+  ]
+}

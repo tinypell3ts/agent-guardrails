@@ -1,0 +1,83 @@
+{
+  "url": "https://www.gov.uk/income-tax-rates",
+  "title": "Income Tax rates and Personal Allowances : Current rates and allowances",
+  "updated_at": "2024-11-07T14:57:18Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Current rates and allowances"
+      ],
+      "anchor": null,
+      "text": "How much Income Tax you pay in each tax year depends on:\n- how much of your income is above your Personal Allowance\n- how much of your income falls within each tax band\nSome income is tax-free.\nThe current tax year is from 6 April 2026 to 5 April 2027.\nThis guide is also available in Welsh (Cymraeg)."
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Your tax-free Personal Allowance"
+      ],
+      "anchor": "your-tax-free-personal-allowance",
+      "text": "The standard Personal Allowance is £12,570, which is the amount of income you do not have to pay tax on."
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Your tax-free Personal Allowance",
+        "If you earn more than £100,000"
+      ],
+      "anchor": "if-you-earn-more-than-100000",
+      "text": "Your personal allowance goes down by £1 for every £2 that your adjusted net income is above £100,000. This means your allowance is zero if your income is £125,140 or above."
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Your tax-free Personal Allowance",
+        "Blind Person’s Allowance"
+      ],
+      "anchor": "blind-persons-allowance",
+      "text": "You may be able to earn more before you start paying Income Tax if you claim Blind Person’s Allowance. This tax-free allowance is added to your Personal Allowance."
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Income Tax rates and bands"
+      ],
+      "anchor": "income-tax-rates-and-bands",
+      "text": "The table shows the tax rates you pay in each band if you have a standard Personal Allowance of £12,570.\nIncome tax bands are different if you live in Scotland.\nBand | Taxable income | Tax rate\nPersonal Allowance | Up to £12,570 | 0%\nBasic rate | £12,571 to £50,270 | 20%\nHigher rate | £50,271 to £125,140 | 40%\nAdditional rate | over £125,140 | 45%\nYou can also see the rates and bands without the Personal Allowance. You do not get a Personal Allowance on taxable income over £125,140."
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Income Tax rates and bands",
+        "If you’re employed or get a pension"
+      ],
+      "anchor": "if-youre-employed-or-get-a-pension",
+      "text": "Check your Income Tax to see:\n- your Personal Allowance and tax code\n- how much tax you’ve paid in the current tax year\n- how much you’re likely to pay for the rest of the year"
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Other allowances"
+      ],
+      "anchor": "other-allowances",
+      "text": "You have tax-free allowances for:\n- savings interest\n- dividend income, if you own shares in a company\nYou may also have tax-free allowances for:\n- your first £1,000 of income from self-employment - this is your ‘trading allowance’\n- your first £1,000 of income from property you rent (unless you’re using the Rent a Room Scheme)\nFind out whether you’re eligible for the trading and property allowances.\nYou pay tax on any interest, dividends or income over your allowances."
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Paying less Income Tax"
+      ],
+      "anchor": "paying-less-income-tax",
+      "text": "The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:\n- charity donations\n- job expenses\n- private pension contributions\n- maintenance payments"
+    },
+    {
+      "headings": [
+        "Current rates and allowances",
+        "Paying less Income Tax",
+        "If you’re married or in a civil partnership"
+      ],
+      "anchor": "if-youre-married-or-in-a-civil-partnership",
+      "text": "You may be able to claim Marriage Allowance to reduce your partner’s tax if your income is less than the standard Personal Allowance.\nIf you do not claim Marriage Allowance and you or your partner were born before 6 April 1935, you may be able to claim Married Couple’s Allowance."
+    }
+  ]
+}

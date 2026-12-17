@@ -1,0 +1,25 @@
+# gov.uk paths in the snapshot, fetched through the Content API by
+# scripts/fetch_govuk.py. Each guide's parts are saved as pages of their own.
+
+# ISAs
+individual-savings-accounts
+lifetime-isa
+junior-individual-savings-accounts
+
+# Pensions
+tax-on-your-private-pension
+tax-on-pension
+early-retirement-pension
+workplace-pensions
+pension-types
+new-state-pension
+government/publications/rates-and-allowances-pension-schemes/pension-schemes-rates
+guidance/pension-schemes-work-out-your-tapered-annual-allowance
+government/publications/increasing-normal-minimum-pension-age/increasing-normal-minimum-pension-age
+government/publications/state-pension-age-timetable/state-pension-age-timetable
+
+# Income and savings tax
+income-tax-rates
+apply-tax-free-interest-on-savings
+tax-on-dividends
+capital-gains-tax

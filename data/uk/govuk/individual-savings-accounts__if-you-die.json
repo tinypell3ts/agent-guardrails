@@ -1,0 +1,23 @@
+{
+  "url": "https://www.gov.uk/individual-savings-accounts/if-you-die",
+  "title": "Individual Savings Accounts (ISAs): If you die",
+  "updated_at": "2025-01-08T15:23:26Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "If you die"
+      ],
+      "anchor": null,
+      "text": "Your ISA will end when either:\n- your executor closes it\n- the administration of your estate is completed\nOtherwise, your ISA provider will close your ISA 3 years and 1 day after you die.\nThere will be no Income Tax or Capital Gains Tax to pay up to that date, but ISA investments will form part of your estate for Inheritance Tax purposes."
+    },
+    {
+      "headings": [
+        "If you die",
+        "Stocks and shares ISAs"
+      ],
+      "anchor": "stocks-and-shares-isas",
+      "text": "Your ISA provider can be instructed to either:\n- sell the investments and pay the proceeds to the administrator or beneficiary of your estate\n- transfer the investments to your surviving spouse’s or civil partner’s ISA - this is only possible if they have the same ISA provider as you\nCheck the terms and conditions of your ISA for details."
+    }
+  ]
+}

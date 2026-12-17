@@ -1,0 +1,31 @@
+{
+  "url": "https://www.gov.uk/tax-on-pension",
+  "title": "Tax when you get a pension: Overview",
+  "updated_at": "2024-11-11T10:01:21Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Overview"
+      ],
+      "anchor": null,
+      "text": "You’ll usually pay tax on income from your pensions. This includes your State Pension.\nThe amount of tax you pay depends on the total income you receive during the tax year.\nYou pay tax if your total annual income adds up to more than your Personal Allowance - this is usually £12,570.\nThis guide is also available in Welsh (Cymraeg)."
+    },
+    {
+      "headings": [
+        "Overview",
+        "Types of pensions"
+      ],
+      "anchor": "types-of-pensions",
+      "text": "There are different types of pensions that you may pay tax on, for example:\n- the basic State Pension or the new State Pension\n- Additional State Pension\n- a private pension such as a workplace or personal pension"
+    },
+    {
+      "headings": [
+        "Overview",
+        "Tax if you inherit a pension"
+      ],
+      "anchor": "tax-if-you-inherit-a-pension",
+      "text": "Different rules apply if you inherit a State pension or a private pension."
+    }
+  ]
+}

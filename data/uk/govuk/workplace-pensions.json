@@ -1,0 +1,23 @@
+{
+  "url": "https://www.gov.uk/workplace-pensions",
+  "title": "Workplace pensions: About workplace pensions",
+  "updated_at": "2015-01-26T15:39:01Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "About workplace pensions"
+      ],
+      "anchor": null,
+      "text": "A workplace pension is a way of saving for your retirement that’s arranged by your employer.\nSome workplace pensions are called ‘occupational’, ‘works’, ‘company’ or ‘work-based’ pensions."
+    },
+    {
+      "headings": [
+        "About workplace pensions",
+        "How they work"
+      ],
+      "anchor": "how-they-work",
+      "text": "A percentage of your pay is put into the pension scheme automatically every payday.\nIn most cases, your employer also adds money into the pension scheme for you. You may also get tax relief from the government."
+    }
+  ]
+}

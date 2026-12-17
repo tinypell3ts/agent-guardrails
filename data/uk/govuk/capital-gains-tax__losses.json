@@ -1,0 +1,102 @@
+{
+  "url": "https://www.gov.uk/capital-gains-tax/losses",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances: If you make a loss",
+  "updated_at": "2024-10-30T14:06:47Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "If you make a loss"
+      ],
+      "anchor": null,
+      "text": "You can report losses on a chargeable asset to HM Revenue and Customs (HMRC) to reduce your total taxable gains.\nLosses used in this way are called ‘allowable losses’."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Using losses to reduce your gain"
+      ],
+      "anchor": "using-losses-to-reduce-your-gain",
+      "text": "When you report a loss, the amount is deducted from the gains you made in the same tax year.\nIf your total taxable gain is still above the tax-free allowance, you can deduct unused losses from previous tax years. If they reduce your gain to the tax-free allowance, you can carry forward the remaining losses to a future tax year."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Reporting losses"
+      ],
+      "anchor": "reporting-losses",
+      "text": "Report your loss by including it on your tax return. If you do not file a Self Assessment tax return, you need to write to HMRC instead.\nIf you write to HMRC, include a signed declaration confirming the information you have sent is correct to the best of your knowledge.\nHMRC will contact you if further information is needed."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Reporting losses",
+        "When to report your loss"
+      ],
+      "anchor": "when-to-report-your-loss",
+      "text": "You do not have to report losses straight away - you can claim up to 4 years after the end of the tax year that you disposed of the asset."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Reporting losses",
+        "What to include"
+      ],
+      "anchor": "what-to-include",
+      "text": "Your report must include:\n- a description of the asset you disposed of\n- the date you disposed of it\n- the amount of the loss\nYou must show how you calculated the loss by including:\n- how much you paid for the asset (the ‘acquisition cost’)\n- the amount you got when you sold the asset (the ‘proceeds from the disposal’)\n- any costs you can deduct (‘allowable expenditure’)\nIn some cases you should use the market value of the asset when working out your loss."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Reporting losses",
+        "What to include",
+        "Deducting costs"
+      ],
+      "anchor": "deducting-costs",
+      "text": "You can deduct certain costs of buying, selling or improving your asset when you work out your loss.\nCosts you can deduct include:\n- fees, for example for valuing or advertising your asset\n- costs to improve assets (that are not normal repairs)\n- Stamp Duty Land Tax and VAT (unless you can reclaim the VAT)"
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Losses when disposing of assets to family and others",
+        "Your husband, wife or civil partner"
+      ],
+      "anchor": "your-husband-wife-or-civil-partner",
+      "text": "You usually do not pay Capital Gains Tax on assets you give or sell to your spouse or civil partner. You cannot claim losses against these assets."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Losses when disposing of assets to family and others",
+        "Other family members and ‘connected people’"
+      ],
+      "anchor": "other-family-members-and-connected-people",
+      "text": "You cannot deduct a loss from giving, selling or disposing of an asset to a family member unless you’re offsetting a gain from the same person.\nThis also applies to ‘connected people’ like business partners."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Losses when disposing of assets to family and others",
+        "Connected people"
+      ],
+      "anchor": "connected-people",
+      "text": "HMRC defines connected people as including:\n- your brothers, sisters, parents, grandparents, children and grandchildren, and their husbands, wives or civil partners\n- the brothers, sisters, parents, grandparents, children and grandchildren of your husband, wife or civil partner - and their husbands, wives or civil partners\n- business partners\n- a company you control\n- trustees where you’re the ‘settlor’ (or someone connected to you is)"
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Claiming for an asset that’s lost its value"
+      ],
+      "anchor": "claiming-for-an-asset-thats-lost-its-value",
+      "text": "You can claim losses on assets that you still own if they become worthless or of ‘negligible value’.\nHMRC has guidance on how to make a negligible value claim."
+    },
+    {
+      "headings": [
+        "If you make a loss",
+        "Special rules"
+      ],
+      "anchor": "special-rules",
+      "text": "HMRC has guidance on the special rules for losses:\n- when someone dies\n- if you’re non-resident and sell UK property or land\n- if you’ve temporarily lived abroad as a ‘non-resident’\n- from your income on shares that are unquoted or in the Enterprise Investment Scheme\n- on overseas assets if you’re ‘non-domiciled’ in the UK and have claimed the ‘remittance basis’"
+    }
+  ]
+}

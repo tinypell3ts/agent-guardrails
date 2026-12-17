@@ -1,0 +1,57 @@
+{
+  "url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free",
+  "title": "Tax on savings interest: How much is tax free",
+  "updated_at": "2016-04-06T00:01:11+01:00",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "How much is tax free"
+      ],
+      "anchor": null,
+      "text": "Your allowances for earning interest before you have to pay tax on it include your:\n- Personal Allowance\n- starting rate for savings\n- Personal Savings Allowance\nYou get these allowances each tax year (6 April to 5 April). How much you get depends on your other income.\nYou can get an estimate of how much tax you have to pay on interest from your savings."
+    },
+    {
+      "headings": [
+        "How much is tax free",
+        "Personal Allowance"
+      ],
+      "anchor": "personal-allowance",
+      "text": "If your Personal Allowance is not fully used by your wages, pension or other income, HMRC will apply it to your savings interest.\nDepending on your total taxable income for the tax year, you may be able to get the starting rate for savings or the Personal Savings Allowance on top of your Personal Allowance."
+    },
+    {
+      "headings": [
+        "How much is tax free",
+        "Starting rate for savings"
+      ],
+      "anchor": "starting-rate-for-savings",
+      "text": "If your other taxable income (not including savings interest or dividends) is less than £17,570, you can get the starter rate for savings. This means you can earn up to £5,000 of interest and not have to pay tax on it.\nThe more you earn from other income (for example your wages or pension), the less your starting rate for savings will be. Every £1 of other income above your Personal Allowance reduces your starting rate for savings by £1."
+    },
+    {
+      "headings": [
+        "How much is tax free",
+        "Starting rate for savings",
+        "Example"
+      ],
+      "anchor": "example",
+      "text": "You earn £16,000 of wages and £200 interest on your savings.\nYour Personal Allowance is £12,570. It’s used up by the first £12,570 of your wages.\nThe remaining £3,430 of your wages (£16,000 minus £12,570) reduces your starting rate for savings by £3,430.\nYour remaining starting rate for savings is £1,570 (£5,000 minus £3,430). This means you will not have to pay tax on your £200 savings interest.\nYou can get the starting rate for savings as well as a Personal Savings Allowance."
+    },
+    {
+      "headings": [
+        "How much is tax free",
+        "Personal Savings Allowance"
+      ],
+      "anchor": "personal-savings-allowance",
+      "text": "Depending on which Income Tax band you’re in, you may be able to earn up to £1,000 of interest without having to pay tax on it. This is your Personal Savings Allowance.\nTo work out your tax band, add all the interest you’ve earned to your other income.\nIncome Tax band | Personal Savings Allowance\nBasic rate | £1,000\nHigher rate | £500\nAdditional rate | £0\nIf your savings interest is more than your allowance, you usually pay Income Tax on the amount above the allowance."
+    },
+    {
+      "headings": [
+        "How much is tax free",
+        "Personal Savings Allowance",
+        "Example"
+      ],
+      "anchor": "example-1",
+      "text": "HMRC estimates you earned £1,300 in savings interest in the previous tax year.\nYour Personal Savings Allowance is £1,000 because you’re a basic rate taxpayer.\nThis means that the:\n- first £1,000 is not taxed\n- remaining £300 is taxed at 20% (basic rate)\n- tax due on your savings interest is £60"
+    }
+  ]
+}

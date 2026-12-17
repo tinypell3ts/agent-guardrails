@@ -1,0 +1,39 @@
+{
+  "url": "https://www.gov.uk/new-state-pension",
+  "title": "The new State Pension: Eligibility",
+  "updated_at": "2025-01-31T11:26:31Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Eligibility"
+      ],
+      "anchor": null,
+      "text": "You’ll be able to claim the new State Pension when you reach State Pension age if you’re:\n- a man born on or after 6 April 1951\n- a woman born on or after 6 April 1953\nIf you were born before, these rules do not apply. Instead, you’ll get the basic State Pension. You may also get Additional State Pension.\nThis guide is also available in Welsh (Cymraeg) and easy read format."
+    },
+    {
+      "headings": [
+        "Eligibility",
+        "Your National Insurance record"
+      ],
+      "anchor": "your-national-insurance-record",
+      "text": "You’ll need 10 qualifying years on your National Insurance record to get any new State Pension.\nA qualifying year is one in which you were:\n- working and made National Insurance contributions\n- getting National Insurance credits for example if you were unemployed, ill or a parent or carer\n- paying voluntary National Insurance contributions\nYou might also qualify if you’ve lived or worked abroad or paid reduced rate National Insurance for married women.\nThe qualifying years on your National Insurance record affect how much State Pension you get. Check your State Pension forecast to see what you might get when you reach State Pension age."
+    },
+    {
+      "headings": [
+        "Eligibility",
+        "If you retire or move abroad"
+      ],
+      "anchor": "if-you-retire-or-move-abroad",
+      "text": "You can claim State Pension abroad if you’ve paid enough National Insurance contributions to qualify. How much you’ll get might be affected if you retire or move abroad."
+    },
+    {
+      "headings": [
+        "Eligibility",
+        "Your spouse or civil partner’s pension"
+      ],
+      "anchor": "your-spouse-or-civil-partners-pension",
+      "text": "Your new State Pension is usually based on your own National Insurance record. In some cases you might inherit State Pension or increase it through a spouse or civil partner."
+    }
+  ]
+}

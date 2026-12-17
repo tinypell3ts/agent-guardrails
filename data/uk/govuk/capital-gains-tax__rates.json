@@ -1,0 +1,75 @@
+{
+  "url": "https://www.gov.uk/capital-gains-tax/rates",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances: Capital Gains Tax rates",
+  "updated_at": "2024-10-30T14:06:47Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Capital Gains Tax rates"
+      ],
+      "anchor": null,
+      "text": "You may pay a different rate of tax on gains on businesses than you do on other assets.\nYou do not usually pay tax when you sell your home.\nYou’ll pay Income Tax and National Insurance contributions on carried interest you receive from 6 April 2026 instead."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you pay higher rate Income Tax"
+      ],
+      "anchor": "if-you-pay-higher-rate-income-tax",
+      "text": "If you’re a higher or additional rate taxpayer, you’ll pay 24% on your gains from 6 April 2026.\nYou can see the rates and allowance for previous years."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you pay basic rate Income Tax"
+      ],
+      "anchor": "if-you-pay-basic-rate-income-tax",
+      "text": "If you’re a basic rate taxpayer, the rate you pay on gains you receive from 6 April 2026 depends on the size of your gain and your taxable income.\nYou can see the rates and allowance for previous years.\nTo work out your rate:\nWork out how much taxable income you have - this is your income minus your Personal Allowance and any other Income Tax reliefs you’re entitled to.\nWork out your total taxable gains.\nDeduct your tax-free allowance from your total taxable gains.\nAdd this amount to your taxable income.\nIf this amount is within the basic Income Tax band, you’ll pay 18% on your gains made from 6 April 2026.\nFor any amount above the basic Income Tax band, you’ll pay 24% on gains made from 6 April 2026."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you pay basic rate Income Tax",
+        "Example 1"
+      ],
+      "anchor": "example-1",
+      "text": "You make a gain on or after 6 April 2026. Your taxable income (your income minus your Personal Allowance and any Income Tax reliefs) is £20,000 and your taxable gains are £12,600.\nFirst, deduct the Capital Gains tax-free allowance from your taxable gain. For the 2026 to 2027 tax year the allowance is £3,000, which leaves £9,600 to pay tax on.\nAdd this to your taxable income. Because the combined amount of £29,600 is less than £37,700 (the basic rate band for the 2026 to 2027 tax year), you pay Capital Gains Tax at 18%.\nThis means you’ll pay £1,728 in Capital Gains Tax."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you pay basic rate Income Tax",
+        "Example 2"
+      ],
+      "anchor": "example-2",
+      "text": "You make a gain on or after 6 April 2026. Your taxable income (your income minus your Personal Allowance and any Income Tax reliefs) is £20,000 and your taxable gains are £52,600.\nFirst, deduct the Capital Gains tax-free allowance from your taxable gain. For the 2026 to 2027 tax year the allowance is £3,000, which leaves £49,600 to pay tax on.\nAdd this to your taxable income. Because the combined amount of £69,600 is more than £37,700 (the basic rate band for the 2026 to 2027 tax year), you will pay Capital Gains Tax at 18% on £17,700 and then 24% on £31,900.\nThis means you will pay £10,842."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you’re a trustee, personal representative or business"
+      ],
+      "anchor": "if-youre-a-trustee-personal-representative-or-business",
+      "text": "Trustees or personal representatives of someone who’s died pay tax at 24% from 6 April 2026.\nYou can see the rates and allowance for previous years."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you’re a trustee, personal representative or business",
+        "If you qualify for Business Asset Disposal Relief"
+      ],
+      "anchor": "if-you-qualify-for-business-asset-disposal-relief",
+      "text": "From 6 April 2026 you’ll pay 18% if you’re a sole trader, partnership or trustee and your gains qualify for Business Asset Disposal Relief.\nYou can see the rates and allowance for previous years."
+    },
+    {
+      "headings": [
+        "Capital Gains Tax rates",
+        "If you’re a trustee, personal representative or business",
+        "If you have gains charged at more than one rate"
+      ],
+      "anchor": "if-you-have-gains-charged-at-more-than-one-rate",
+      "text": "You can use your tax-free allowance against the gains that would be charged at the highest rates (for example, where you would pay 24% and 18% tax).\nYou can see the rates and allowance for previous years."
+    }
+  ]
+}

@@ -150,3 +150,28 @@ def test_a_broken_snapshot_file_fails_to_load(tmp_path: Path) -> None:
     (tmp_path / "bad.json").write_text('{"url": "https://www.gov.uk/x"}')
     with pytest.raises(ValueError, match="title"):
         load_snapshot(tmp_path)
+
+
+# --- the committed snapshot
+
+SNAPSHOT = Path(__file__).resolve().parent.parent / "data" / "uk" / "govuk"
+
+
+def test_the_committed_snapshot_loads() -> None:
+    pages = load_snapshot(SNAPSHOT)
+    assert pages, "the snapshot is empty"
+    for page in pages.values():
+        assert page.sections, f"{page.url} has no text"
+        assert page.fetched_on >= page.updated_at.date()
+
+
+def test_every_listed_path_is_in_the_snapshot() -> None:
+    lines = (SNAPSHOT / "pages.txt").read_text().splitlines()
+    paths = [line.strip() for line in lines if line.strip() and not line.startswith("#")]
+    urls = load_snapshot(SNAPSHOT)
+    missing = [path for path in paths if f"https://www.gov.uk/{path}" not in urls]
+    assert missing == []
+
+
+def test_the_snapshot_carries_its_licence() -> None:
+    assert "Open Government Licence v3.0" in (SNAPSHOT / "NOTICE.md").read_text()

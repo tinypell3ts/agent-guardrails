@@ -1,0 +1,48 @@
+{
+  "url": "https://www.gov.uk/tax-on-dividends",
+  "title": "Tax on dividends: Check if you have to pay tax on dividends",
+  "updated_at": "2024-12-02T16:37:01Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Check if you have to pay tax on dividends"
+      ],
+      "anchor": null,
+      "text": "You may get a dividend payment if you own shares in a company.\nYou can earn some dividend income each year without paying tax.\nThis guide is also available in Welsh (Cymraeg)."
+    },
+    {
+      "headings": [
+        "Check if you have to pay tax on dividends",
+        "How dividends are taxed"
+      ],
+      "anchor": "how-dividends-are-taxed",
+      "text": "You do not pay tax on any dividend income that falls within your Personal Allowance (the amount of income you can earn each year without paying tax).\nYou also get a dividend allowance of £500 each year. You only pay tax on any dividend income above the dividend allowance.\nYou do not pay tax on dividends from shares in an ISA."
+    },
+    {
+      "headings": [
+        "Check if you have to pay tax on dividends",
+        "How much tax you pay"
+      ],
+      "anchor": "how-much-tax-you-pay",
+      "text": "How much tax you pay on dividends above the dividend allowance depends on your Income Tax band.\nThis table shows the rates from 6 April 2026 to 5 April 2027. You can also see rates and allowances for past tax years.\nTax band | Tax rate on dividends over the allowance\nBasic rate | 10.75%\nHigher rate | 35.75%\nAdditional rate | 39.35%\nTo work out your tax band, add your total dividend income to your other income. You may pay tax at more than one rate.\nYou may be able to get an estimate of how much tax you have to pay on dividends you receive."
+    },
+    {
+      "headings": [
+        "Check if you have to pay tax on dividends",
+        "How much tax you pay",
+        "Example"
+      ],
+      "anchor": "example",
+      "text": "You get £3,000 in dividends and earn £29,570 in wages in the 2026 to 2027 tax year.\nThis gives you a total income of £32,570.\nYou have a Personal Allowance of £12,570. Take this off your total income to leave a taxable income of £20,000.\nThis is in the basic rate tax band, so you would pay:\n- 20% tax on £17,000 of wages\n- no tax on £500 of dividends, because of the dividend allowance\n- 10.75% tax on £2,500 of dividends"
+    },
+    {
+      "headings": [
+        "Check if you have to pay tax on dividends",
+        "Check if you need to tell HMRC"
+      ],
+      "anchor": "check-if-you-need-to-tell-hmrc",
+      "text": "If you have dividend payments over both your unused Personal Allowance and dividend allowance, you need to report these to HM Revenue and Customs (HMRC)."
+    }
+  ]
+}

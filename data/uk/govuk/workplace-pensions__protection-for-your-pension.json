@@ -1,0 +1,58 @@
+{
+  "url": "https://www.gov.uk/workplace-pensions/protection-for-your-pension",
+  "title": "Workplace pensions: Protection for your pension",
+  "updated_at": "2015-01-26T15:39:01Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Protection for your pension"
+      ],
+      "anchor": null,
+      "text": "How your pension is protected depends on the type of scheme."
+    },
+    {
+      "headings": [
+        "Protection for your pension",
+        "Defined contribution pension schemes",
+        "If your employer goes bust"
+      ],
+      "anchor": "if-your-employer-goes-bust",
+      "text": "Defined contribution pensions are usually run by pension providers, not employers. You will not lose your pension pot if your employer goes bust."
+    },
+    {
+      "headings": [
+        "Protection for your pension",
+        "Defined contribution pension schemes",
+        "If your pension provider goes bust"
+      ],
+      "anchor": "if-your-pension-provider-goes-bust",
+      "text": "If the pension provider was authorised by the Financial Conduct Authority and cannot pay you, you can get compensation from the Financial Services Compensation Scheme (FSCS)."
+    },
+    {
+      "headings": [
+        "Protection for your pension",
+        "Defined contribution pension schemes",
+        "Trust-based schemes"
+      ],
+      "anchor": "trust-based-schemes",
+      "text": "Some defined contribution schemes are run by a trust appointed by the employer. These are called ‘trust-based schemes’.\nYou’ll still get your pension if your employer goes out of business. But you might not get as much because the scheme’s running costs will be paid by members’ pension pots instead of the employer."
+    },
+    {
+      "headings": [
+        "Protection for your pension",
+        "Defined benefit pension schemes"
+      ],
+      "anchor": "defined-benefit-pension-schemes",
+      "text": "Your employer is responsible for making sure there’s enough money in a defined benefit pension to pay each member the promised amount.\nYour employer cannot touch the money in your pension if they’re in financial trouble.\nYou’re usually protected by the Pension Protection Fund if your employer goes bust and cannot pay your pension.\nThe Pension Protection Fund usually pays:\n- 100% compensation if you’ve reached the scheme’s pension age\n- 90% compensation if you’re below the scheme’s pension age"
+    },
+    {
+      "headings": [
+        "Protection for your pension",
+        "Fraud, theft or bad management"
+      ],
+      "anchor": "fraud-theft-or-bad-management",
+      "text": "If there’s a shortfall in your company’s pension fund because of fraud or theft, you may be eligible for compensation from the Fraud Compensation Fund.\nIf you want to make a complaint about the way your workplace pension scheme is run, read guidance from MoneyHelper to find out who to contact."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://www.gov.uk/capital-gains-tax/work-out-need-to-pay",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances: Work out if you need to pay",
+  "updated_at": "2024-10-30T14:06:47Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Work out if you need to pay"
+      ],
+      "anchor": null,
+      "text": "You need to pay Capital Gains Tax when you sell an asset if your total taxable gains are above your annual Capital Gains Tax allowance."
+    },
+    {
+      "headings": [
+        "Work out if you need to pay",
+        "Work out your total taxable gains"
+      ],
+      "anchor": "work-out-your-total-taxable-gains",
+      "text": "Work out the gain for each asset (or your share of an asset if it’s jointly owned). Do this for the personal possessions, shares or investments , UK property, business assets or cryptoassets you’ve disposed of in the tax year.\nAdd together the gains from each asset.\nDeduct any allowable losses.\nThe tax year runs from 6 April to 5 April the following year.\nYou’ll need to report and pay Capital Gains Tax if your taxable gains are above your allowance."
+    },
+    {
+      "headings": [
+        "Work out if you need to pay",
+        "If your total gains are less than the tax-free allowance"
+      ],
+      "anchor": "if-your-total-gains-are-less-than-the-tax-free-allowance",
+      "text": "You do not have to pay tax if your total taxable gains are under your Capital Gains Tax allowance.\nIf you’re registered for Self Assessment, you need to report your gains in your tax return if the total amount you sold the assets for was more than:\n- £50,000 - for the tax year 2023 to 2024 onwards\n- 4 times your allowance - for the tax years before 2023 to 2024\nThere are different rules for reporting a loss."
+    },
+    {
+      "headings": [
+        "Work out if you need to pay",
+        "If you’re non-resident"
+      ],
+      "anchor": "if-youre-non-resident",
+      "text": "You need to tell HMRC when you sell property or land even if your gain is below the tax-free allowance or you make a loss. Non-residents do not pay tax on other capital gains."
+    }
+  ]
+}

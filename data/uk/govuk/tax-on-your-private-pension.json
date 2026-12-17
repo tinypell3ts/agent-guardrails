@@ -1,0 +1,23 @@
+{
+  "url": "https://www.gov.uk/tax-on-your-private-pension",
+  "title": "Tax on your private pension contributions: Overview",
+  "updated_at": "2024-11-08T15:41:39Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Overview"
+      ],
+      "anchor": null,
+      "text": "Your private pension contributions are tax-free up to certain limits.\nThis applies to most private pension schemes, for example:\n- workplace pensions\n- personal and stakeholder pensions\n- overseas pension schemes that qualify for UK tax relief - ask your provider if it’s a ‘qualifying overseas pension scheme’\nPension schemes must be registered with HM Revenue and Customs (HMRC) to qualify for tax relief. Check with your pension provider if you’re unsure if your scheme is registered or not.\nYou pay tax when you take money out of a pension.\nThis guide is also available in Welsh (Cymraeg)."
+    },
+    {
+      "headings": [
+        "Overview",
+        "Limits to your tax-free contributions"
+      ],
+      "anchor": "limits-to-your-tax-free-contributions",
+      "text": "You usually pay tax if savings in your pension pots go above:\n- 100% of your earnings in a year - this is the limit on tax relief you get\n- £60,000 a year - check your ‘annual allowance’\nYou also pay tax on contributions if your pension provider:\n- is not registered for tax relief with HMRC\n- does not invest your pension pot according to HMRC’s rules"
+    }
+  ]
+}

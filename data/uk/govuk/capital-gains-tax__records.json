@@ -1,0 +1,31 @@
+{
+  "url": "https://www.gov.uk/capital-gains-tax/records",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances: Record keeping",
+  "updated_at": "2024-10-30T14:06:47Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Record keeping"
+      ],
+      "anchor": null,
+      "text": "You need to collect records to work out your gains and fill in your tax return. You must keep them for at least a year after the Self Assessment deadline.\nYou’ll need to keep records for longer if you sent your tax return late or HM Revenue and Customs (HMRC) have started a check into your return.\nBusinesses must keep records for 5 years after the deadline."
+    },
+    {
+      "headings": [
+        "Record keeping",
+        "Records you’ll need"
+      ],
+      "anchor": "records-youll-need",
+      "text": "Keep receipts, bills and invoices that show the date and the amount:\n- you paid for an asset\n- of any additional costs like fees for professional advice, Stamp Duty, improvement costs, or to establish the market value\n- you received for the asset - including things like payments you get later in instalments, or compensation if the asset was damaged\nAlso keep any contracts for buying and selling the asset (for example from solicitors or stockbrokers) and copies of any valuations.\nThere are specific records you’ll need if you’re disposing of cryptoassets."
+    },
+    {
+      "headings": [
+        "Record keeping",
+        "If you do not have records"
+      ],
+      "anchor": "if-you-do-not-have-records",
+      "text": "You must try to recreate your records if you cannot replace them after they’ve been lost, stolen or destroyed.\nIf you fill in your tax return using recreated records, you’ll need to show where figures are:\n- estimated - that you want HMRC to accept as final\n- provisional - that you’ll update later with the actual figures"
+    }
+  ]
+}

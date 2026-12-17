@@ -1,0 +1,23 @@
+{
+  "url": "https://www.gov.uk/capital-gains-tax",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances: Overview",
+  "updated_at": "2024-10-30T14:06:47Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Overview"
+      ],
+      "anchor": null,
+      "text": "Capital Gains Tax is a tax on the profit when you sell (or ‘dispose of’) something (an ‘asset’) that’s increased in value.\nIt’s the gain you make that’s taxed, not the amount of money you receive. For example, if you bought a painting for £5,000 and sold it later for £25,000, you’ve made a gain of £20,000 (£25,000 minus £5,000).\nSome assets are tax-free. You also do not have to pay Capital Gains Tax if all your gains in a year are under your tax-free allowance.\nIf you sold a UK residential property and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account.\nThis guide is also available in Welsh (Cymraeg)."
+    },
+    {
+      "headings": [
+        "Overview",
+        "Disposing of an asset"
+      ],
+      "anchor": "disposing-of-an-asset",
+      "text": "Disposing of an asset includes:\n- selling it\n- giving it away as a gift, or transferring it to someone else\n- swapping it for something else\n- getting compensation for it - like an insurance payout if it’s been lost or destroyed"
+    }
+  ]
+}

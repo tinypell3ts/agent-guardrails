@@ -11,7 +11,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | Check command, with a coverage floor per package | Built |
 | CI on push (the check command) | Built |
 | Fake ADK model for offline tests | Built |
-| gov.uk snapshot: parser and fetch command | Built (the pages themselves: in progress) |
+| gov.uk snapshot: parser, fetch command and the pages | Built |
 | UK rules file | Planned |
 | Policy files for `guidance` and `targeted_support` | Planned |
 | Test set (dev and held-out), case-writing guide | Planned |

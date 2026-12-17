@@ -1,0 +1,31 @@
+{
+  "url": "https://www.gov.uk/early-retirement-pension/benefits",
+  "title": "Early retirement, your pension and benefits: Benefits",
+  "updated_at": "2015-04-06T00:01:09+01:00",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Benefits"
+      ],
+      "anchor": null,
+      "text": "The amount of money you get from any income-related benefits could be affected if you take your pension early, such as money you get from:\n- Housing Benefit\n- income-related Employment and Support Allowance\n- Pension Credit\n- Universal Credit"
+    },
+    {
+      "headings": [
+        "Benefits",
+        "Benefits if you retire early because of ill health"
+      ],
+      "anchor": "benefits-if-you-retire-early-because-of-ill-health",
+      "text": "If you retire early because of ill health you may be entitled to other benefits. Use a benefits calculator to check."
+    },
+    {
+      "headings": [
+        "Benefits",
+        "Get help"
+      ],
+      "anchor": "get-help",
+      "text": "If you want to know more about how taking early retirement can affect your benefits, you can get help from:\n- Citizens Advice\n- MoneyHelper"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://www.gov.uk/new-state-pension/when-youre-paid",
+  "title": "The new State Pension: When you're paid",
+  "updated_at": "2025-01-31T11:26:31Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "When you're paid"
+      ],
+      "anchor": null,
+      "text": "After you’ve claimed your State Pension you’ll get a letter about your payments.\nThe new State Pension is usually paid into your account every 4 weeks. If you want to change the account, tell the Pension Service.\nThere are different rules if you live abroad."
+    },
+    {
+      "headings": [
+        "When you're paid",
+        "Your first payment"
+      ],
+      "anchor": "your-first-payment",
+      "text": "You’ll be asked when you want to start getting your State Pension when you claim. Your first payment will be no later than 5 weeks after the date you choose.\nYou’ll get a full payment every 4 weeks after that.\nYou might get part of a payment before your first full payment. The letter confirming your State Pension payment will tell you what to expect."
+    },
+    {
+      "headings": [
+        "When you're paid",
+        "Your payment day"
+      ],
+      "anchor": "your-payment-day",
+      "text": "The day your pension is paid depends on your National Insurance number.\nYou might be paid earlier if your normal payment day is a bank holiday.\nLast 2 digits of your National Insurance number | Payment day of the week\n00 to 19 | Monday\n20 to 39 | Tuesday\n40 to 59 | Wednesday\n60 to 79 | Thursday\n80 to 99 | Friday"
+    }
+  ]
+}

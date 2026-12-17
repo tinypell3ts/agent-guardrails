@@ -1,0 +1,23 @@
+{
+  "url": "https://www.gov.uk/capital-gains-tax/market-value",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances: Market value",
+  "updated_at": "2024-10-30T14:06:47Z",
+  "fetched_on": "2026-12-17",
+  "sections": [
+    {
+      "headings": [
+        "Market value"
+      ],
+      "anchor": null,
+      "text": "Your gain is usually the difference between what you paid for your asset and what you sold it for.\nThere are some situations where you use the market value instead.\nSituation | Use market value at\nGifts | Date of gift\nAssets sold for less than they were worth to help the buyer | Date of sale\nInherited assets where you do not know the Inheritance Tax value | Date of death\nAssets owned before April 1982 | 31 March 1982"
+    },
+    {
+      "headings": [
+        "Market value",
+        "Checking the market value"
+      ],
+      "anchor": "checking-the-market-value",
+      "text": "HM Revenue and Customs (HMRC) can check your valuation.\nAfter you’ve disposed of the asset, complete a ‘Post-transaction valuation check’ form. Return it to the address on the form - allow at least 3 months for HMRC’s response."
+    }
+  ]
+}
