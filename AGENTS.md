@@ -83,6 +83,8 @@ Current:
 ├── pyproject.toml       # the uv workspace root: its members, dev tools, ruff, pytest and coverage settings
 ├── uv.lock
 ├── .python-version      # 3.12
+├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor)
+├── tests/               # offline tests for the whole workspace
 ├── packages/            # each with its own pyproject.toml and CHANGELOG.md, code under src/<name>/
 │   ├── agent_guardrails/   # generic guardrail library (empty so far)
 │   ├── guardrail_service/  # the checks as an HTTP service (empty so far)
@@ -104,7 +106,12 @@ Every command listed here must run. `uv` runs everything; it fetches the Python 
 
 ```bash
 uv sync                # install the four packages (editable) and the dev tools into .venv
+scripts/check.sh       # everything that must pass before every commit: lint, format check, the offline tests, branch coverage of at least 95% overall and for each package
+uv run pytest          # just the tests
+uv run ruff format .   # format the Python (Markdown is left alone)
 ```
+
+The check command's per-package floor comes from `scripts/coverage_per_package.py`, because coverage on its own only has one floor for everything. A package with no code yet shows "no code yet" and passes.
 
 ## Conventions
 
