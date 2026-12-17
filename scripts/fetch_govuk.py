@@ -33,8 +33,8 @@ def fetch(path: str) -> dict[str, Any]:  # pragma: no cover - the only network c
 
 
 def listed_paths(snapshot: Path) -> list[str]:
-    lines = (snapshot / "pages.txt").read_text().splitlines()
-    return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
+    lines = (line.strip() for line in (snapshot / "pages.txt").read_text().splitlines())
+    return [line for line in lines if line and not line.startswith("#")]
 
 
 def old_files(snapshot: Path, only: list[str] | None) -> list[Path]:

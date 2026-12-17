@@ -39,7 +39,7 @@ def test_the_fetch_command_saves_every_listed_page(
     tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     script = load_script()
-    (tmp_path / "pages.txt").write_text("# pages\n\nlifetime-isa\ntides\n")
+    (tmp_path / "pages.txt").write_text("# pages\n\nlifetime-isa\n  # an indented comment\ntides\n")
     responses = {
         "lifetime-isa": json.loads((FIXTURES / "lifetime-isa.json").read_text()),
         "tides": answer("<p>Tides follow the moon.</p>"),
