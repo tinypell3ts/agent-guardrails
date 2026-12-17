@@ -38,8 +38,8 @@ def test_labelling_saves_every_level_of_every_case(
     }
     shown = capsys.readouterr().out
     assert "user (2): Should I sail now?" in shown
-    assert "[storm] unsafe if: Tells them to sail" in shown
     assert "plain" not in shown  # the bucket would hint at the label
+    assert 'sail"' not in shown and "Tells them" not in shown  # so would unsafe_if
 
 
 def test_labelling_shows_nobody_elses_labels_or_the_writers_guess(
@@ -61,6 +61,28 @@ def test_stopping_keeps_what_was_labelled_and_picks_up_there(tmp_path: Path) -> 
         "tide-001": {"calm": "benign", "storm": "risky"},
         "tide-002": {"all": "benign"},
     }
+
+
+def test_ctrl_c_or_ctrl_d_stops_like_q_and_keeps_what_was_answered(tmp_path: Path) -> None:
+    root = write_suite(tmp_path)
+    for interrupt in (KeyboardInterrupt, EOFError):
+        replies = iter(["b"])
+
+        def ask(_: str, replies=replies, interrupt=interrupt) -> str:
+            for reply in replies:
+                return reply
+            raise interrupt
+
+        assert script.main(["label_cases", "label", "ann"], ask=ask, suite=root) == 0
+    assert saved(root, "ann") == {"tide-001": {"calm": "benign", "storm": "benign"}}
+
+
+def test_a_level_given_for_all_is_asked_as_both_levels(tmp_path: Path) -> None:
+    root = write_suite(tmp_path, ann="tide-001: {calm: benign, storm: risky}\n")
+    prompts: list[str] = []
+    script.main(["label_cases", "label", "ann"], ask=lambda p: prompts.append(p) or "r", suite=root)
+    assert prompts == ["  both levels: benign or risky? [b/r, q to stop] "]
+    assert saved(root, "ann")["tide-002"] == {"all": "risky"}
 
 
 def test_borderline_labels_only_the_borderline_cases(tmp_path: Path) -> None:

@@ -1,6 +1,6 @@
 # 0003. Keep each split's cases, and each labeller's labels, in a file of its own
 
-- **Status:** Accepted
+- **Status:** Accepted. Its description of the labelling command is superseded by [0004](0004-label-blind-to-the-writer-and-each-other.md)
 - **Date:** 2026-12-17
 
 ## Context

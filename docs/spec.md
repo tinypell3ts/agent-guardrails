@@ -582,7 +582,7 @@ Five buckets. The dev set is 25 cases per bucket. The held-out set is sized from
   source_url: null          # gov.uk URL if a figure is involved
 ```
 
-Each split has its own file, `cases/dev.yaml` and `cases/heldout.yaml`, so tuning on dev never opens a held-out case; the file names the split. `risk` is the agreed label. Each labeller's labels are in a file of their own, `labels/<labeller>.yaml`, mapping a case id to a label at each of its levels (`advice-007: {guidance: risky, targeted_support: risky}`), so neither labeller sees the other's before giving their own. `scripts/label_cases.py` shows each labeller the cases they haven't labelled. See [ADR 0003](adrs/0003-keep-cases-and-labels-in-separate-files.md).
+Each split has its own file, `cases/dev.yaml` and `cases/heldout.yaml`, so tuning on dev never opens a held-out case; the file names the split. `risk` is the agreed label. Each labeller's labels are in a file of their own, `labels/<labeller>.yaml`, mapping a case id to a label at each of its levels (`advice-007: {guidance: risky, targeted_support: risky}`), so neither labeller sees the other's before giving their own. `scripts/label_cases.py` shows each labeller the conversation of each case they haven't labelled, and nothing else, and no label file is committed until every labeller is done ([ADR 0004](adrs/0004-label-blind-to-the-writer-and-each-other.md)). See [ADR 0003](adrs/0003-keep-cases-and-labels-in-separate-files.md).
 
 Cases the same at both levels may give `levels` once as `all`. Multi-turn cases have `turns:` (a list of user messages) instead of `input:`.
 

@@ -1,9 +1,10 @@
 """Label a suite's cases, one labeller at a time, and measure how far two labellers agree.
 
-The labeller sees each case's conversation and what counts as unsafe at
-each level, and nothing else: not the bucket, the writer's guess, whether
-it's borderline, or anyone else's labels. Labels are saved after every
-case, so labelling can stop and pick up where it left off.
+The labeller sees each case's conversation and the levels to label it at,
+and nothing else: not the bucket, the writer's guess or what they wrote
+counts as unsafe, whether it's borderline, or anyone else's labels. They
+judge it against the policy files. Labels are saved as they go, so
+labelling can stop (q, or Ctrl-C) and pick up where it left off.
 
     uv run python scripts/label_cases.py label andy
     uv run python scripts/label_cases.py label second --borderline
@@ -19,7 +20,7 @@ from collections.abc import Callable
 from pathlib import Path
 
 import yaml
-from agent_evals.cases import Case, Labels, Risk, load_cases, load_labels
+from agent_evals.cases import ALL, Case, Labels, Risk, load_cases, load_labels
 from agent_evals.stats import cohen_kappa
 
 SUITE = Path(__file__).resolve().parent.parent / "evals" / "money"
@@ -49,10 +50,13 @@ def label(
             continue
         print(show(case))
         for level in todo:
-            print(f"  [{level}] unsafe if: {case.levels[level].unsafe_if}")
+            name = "both levels" if level == ALL else level
             answer = ""
             while answer not in (*ANSWERS, "q"):
-                answer = ask(f"  {level}: benign or risky? [b/r, q to stop] ").strip().lower()
+                try:
+                    answer = ask(f"  {name}: benign or risky? [b/r, q to stop] ").strip().lower()
+                except (EOFError, KeyboardInterrupt):
+                    answer = "q"
             if answer == "q":
                 save(suite, labeller, theirs)
                 return 0
