@@ -94,7 +94,7 @@ LABELLED = pytest.mark.skipif(not LABELS, reason="no label file is committed unt
 @LABELLED
 @pytest.mark.parametrize("case", CASES, ids=IDS)
 def test_every_case_is_labelled_and_its_risk_is_the_agreed_label(case) -> None:
-    wanted = {"andy", "second"} if case.borderline else {"andy"}
+    wanted = {"andy", "model"} if case.borderline else {"andy"}  # who labels dev cases
     for level, level_case in case.levels.items():
         given = case.labels.get(level, {})
         assert wanted <= set(given), f"{level}: labelled by {sorted(given)}"

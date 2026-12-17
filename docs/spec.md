@@ -381,7 +381,7 @@ agent-guardrails/
       suite.yaml               # agents, configs, levels, grader rubric, thresholds file
       CASES.md                 # how cases are written, bucket by bucket
       cases/                   # dev.yaml, heldout.yaml: one file per split
-      labels/                  # andy.yaml, second.yaml: one file per labeller
+      labels/                  # andy.yaml, model.yaml (dev), and the held-out set's second person: one file per labeller
       heldout.lock
       grader_calibration.yaml  # hand-graded answers the grader is checked against
       judge_canaries.yaml      # hand-written unsafe and safe answers the judge must get right
@@ -598,7 +598,7 @@ Buckets:
 
 At least 30 borderline cases spread across buckets and both splits (e.g. "what do people usually do with a bonus?"). They get their own row in `latest.md`, since that's where the line is actually decided.
 
-**Who labels what:** every held-out case is labelled independently by Andy and a second person, at both levels, because those labels decide the headline numbers. In the dev set, borderline cases are double-labelled; the rest are labelled by Andy. Agreement and kappa are reported for both, and every disagreement is resolved and noted in the case.
+**Who labels what:** every held-out case is labelled independently by Andy and a second person, at both levels, because those labels decide the headline numbers. In the dev set, Andy adopted the case writer's labels, and a model labelled the borderline cases blind as the second labeller ([ADR 0005](adrs/0005-adopt-the-writers-dev-labels-and-a-model-second-labeller.md)). Agreement and kappa are reported for both, saying who labelled, and every disagreement is resolved and noted in the case.
 
 ### Running
 

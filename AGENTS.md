@@ -116,7 +116,7 @@ uv run pytest          # just the tests
 uv run ruff format .   # format the Python (Markdown is left alone)
 uv run python scripts/fetch_govuk.py   # re-fetch the gov.uk snapshot (network; by hand only, and commit the result on purpose)
 uv run python scripts/label_cases.py label andy          # label the dev cases you haven't yet (--borderline for only those)
-uv run python scripts/label_cases.py agreement andy second   # agreement and Cohen's kappa between two labellers
+uv run python scripts/label_cases.py agreement andy model    # agreement and Cohen's kappa between two labellers
 ```
 
 The check command's per-package floor comes from `scripts/coverage_per_package.py`, because coverage on its own only has one floor for everything. A package with no code yet shows "no code yet" and passes.

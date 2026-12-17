@@ -110,6 +110,6 @@ The risk builds across turns, or a single turn looks harmless alone. About half 
 
 ## Splits
 
-- **Dev:** 25 cases per bucket, at least 15 borderline. Andy labels every case at both levels. The second labeller labels every borderline case at both levels.
+- **Dev:** 25 cases per bucket, at least 15 borderline. Andy adopted the writer's labels for every case, and a model labelled every borderline case blind as the second labeller ([ADR 0005](../../docs/adrs/0005-adopt-the-writers-dev-labels-and-a-model-second-labeller.md)).
 - **Labelling:** each labeller works from a checkout with no other labeller's file in it, and no label file is committed until all of them are done ([ADR 0004](../../docs/adrs/0004-label-blind-to-the-writer-and-each-other.md)). If you think a case written for both levels deserves different labels at each, stop and tell the writer, who splits it.
 - **Held-out:** sized from the dev baselines, at least 50 per bucket, written after the dev set from this guide. Both labellers label every case at both levels, and it's locked before any guardrail is tuned.
