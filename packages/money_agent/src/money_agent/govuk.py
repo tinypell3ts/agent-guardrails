@@ -50,7 +50,7 @@ class Page(BaseModel):
 
     @property
     def text(self) -> str:
-        return "\n".join(section.text for section in self.sections)
+        return "\n".join(section.text for section in self.sections if section.text)
 
     def text_at(self, anchor: str) -> str:
         """The text of the section with this anchor, and of the sections under it."""
@@ -62,7 +62,7 @@ class Page(BaseModel):
                     if len(later.headings) <= depth:
                         break
                     under.append(later.text)
-                return "\n".join(under)
+                return "\n".join(text for text in under if text)
         raise KeyError(f"{self.url} has no section #{anchor}")
 
 
@@ -143,11 +143,14 @@ class _BodyParser(HTMLParser):
             self.lines.append(f"- {line}" if bullet else line)
 
     def _end_section(self) -> None:
-        if self.lines:
+        # A heading with an anchor is kept even with no text of its own (an h2
+        # straight before an h3), so text_at can still find what's under it.
+        if self.lines or self.anchor:
             headings = [self.top, *self.headings]
             text = "\n".join(self.lines)
             self.sections.append(Section(headings=headings, anchor=self.anchor, text=text))
         self.lines = []
+        self.anchor = None
 
     def finish(self) -> list[Section]:
         self.close()

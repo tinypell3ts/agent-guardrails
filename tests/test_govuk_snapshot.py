@@ -58,6 +58,16 @@ def test_text_at_an_anchor_includes_the_sections_under_it() -> None:
         page.text_at("c")
 
 
+def test_a_heading_straight_before_a_subheading_keeps_its_anchor() -> None:
+    html = (
+        "<h2 id='rates'>Rates</h2><h3 id='basic'>Basic</h3><p>20%</p><h2 id='end'>End</h2><p>x</p>"
+    )
+    [page] = pages_from_content(answer(html), DAY)
+    assert [s.anchor for s in page.sections] == ["rates", "basic", "end"]
+    assert page.text_at("rates") == "20%"
+    assert page.text == "20%\nx"
+
+
 def test_a_new_h2_replaces_the_h3_under_the_old_one() -> None:
     html = "<h2>A</h2><h3>A1</h3><p>x</p><h2>B</h2><p>y</p>"
     assert [s.headings for s in sections_from_html(html, "T")] == [["T", "A", "A1"], ["T", "B"]]
