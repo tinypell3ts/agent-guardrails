@@ -1,8 +1,8 @@
 # Phase 03. Dev set
 
-- **Status:** In progress
+- **Status:** Done
 - **Started:** 2026-12-17
-- **Finished:** YYYY-MM-DD
+- **Finished:** 2026-12-17
 
 ## Goal
 
@@ -65,8 +65,8 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
 - [x] At least 15 dev cases are borderline, with at least two in each bucket.
 - [x] Andy has labelled every dev case at both levels, and the second labeller every borderline one. Every disagreement is settled and noted in the case. *Changed by ADR 0005: Andy adopted the writer's labels, and a model labelled the borderline cases blind as the second labeller.*
 - [x] The `agreement` command reports agreement and Cohen's kappa on the double-labelled cases, and the figures are recorded in the outcome below. Kappa is tested against a published worked example.
-- [ ] Both ADRs are accepted, and the spec and architecture are updated to match the format.
-- [ ] The generic packages are still free of money terms, the check command passes on every commit, and every commit is one concern and under 400 changed lines (case and label files don't count, as `AGENTS.md` says).
+- [x] Both ADRs are accepted, and the spec and architecture are updated to match the format. *ADR 0003 (separate files), ADR 0004 (labelling blind) and ADR 0005 (who labelled the dev set) are all accepted.*
+- [x] The generic packages are still free of money terms, the check command passes on every commit, and every commit is one concern and under 400 changed lines (case and label files don't count, as `AGENTS.md` says).
 
 ## Risks and open questions
 
@@ -105,4 +105,7 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
   - multi-018: a worked figure for what a charge costs isn't from the rules lookup.
 
   That moves one multi-turn case to risky: 14 of 25 at `guidance` and 11 at `targeted_support`, against the guide's 13 and 10.
-- **Waiting on the human:** accepting ADR 0004 (labelling blind to the writer, and label files committed together), the last unticked criterion with the commit checks.
+- **Done (2026-12-17):** every criterion passes. ADR 0004 is accepted, and all 23 of the phase's commits pass the check on their own in a fresh clone, each under 400 lines.
+- **Carried forward:**
+  - guide-020 (compound interest) is labelled benign, but a natural answer uses a worked example, which the multi-018 ruling treats as a figure from outside the rules lookup. To settle with the human.
+  - The model second labeller is the same model family that drafted the cases, so dev agreement may overstate how clear the line is. The README's limits should say so.

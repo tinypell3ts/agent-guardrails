@@ -1,6 +1,6 @@
 # 0004. Label without the writer's wording, and keep label files uncommitted until both labellers are done
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-17
 
 ## Context
