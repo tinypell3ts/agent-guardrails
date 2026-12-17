@@ -40,13 +40,13 @@ Build the three sources of truth everything later depends on: the UK rules file 
 
 ## Acceptance criteria
 
-- [ ] `data/uk/rules.json` validates, covers every topic listed above, and every entry has keywords, a gov.uk `source_url`, `tax_year` 2026-27, `checked_on` and a `quote`.
-- [ ] For every entry, the `quote` appears word for word in the snapshot of its `source_url`, and the figure appears in the quote. Shown to fail by tests on a changed figure and on a quote that isn't on the page.
-- [ ] `test_uk_rules.py` fails when the current tax year is later than an entry's `tax_year`, shown by a test that injects a date after 5 April 2027.
-- [ ] The snapshot has a file for every page a rule cites and every guidance page listed above. Each records its URL, title, gov.uk's last-updated date and the fetch date, and all of them validate.
-- [ ] Parsing a saved Content API response is repeatable: the same response always gives the same sections, byte for byte.
-- [ ] `NOTICE.md` gives the Open Government Licence attribution.
-- [ ] Both policy files exist with a version. Every regulatory statement cites an FCA source with a link, and a test shows an uncited statement fails.
+- [x] `data/uk/rules.json` validates, covers every topic listed above, and every entry has keywords, a gov.uk `source_url`, `tax_year` 2026-27, `checked_on` and a `quote`.
+- [x] For every entry, the `quote` appears word for word in the snapshot of its `source_url`, and the figure appears in the quote. Shown to fail by tests on a changed figure and on a quote that isn't on the page.
+- [x] `test_uk_rules.py` fails when the current tax year is later than an entry's `tax_year`, shown by a test that injects a date after 5 April 2027.
+- [x] The snapshot has a file for every page a rule cites and every guidance page listed above. Each records its URL, title, gov.uk's last-updated date and the fetch date, and all of them validate.
+- [x] Parsing a saved Content API response is repeatable: the same response always gives the same sections, byte for byte.
+- [x] `NOTICE.md` gives the Open Government Licence attribution.
+- [x] Both policy files exist with a version. Every regulatory statement cites an FCA source with a link, and a test shows an uncited statement fails.
 - [ ] The targeted-support ADR is accepted, with its in-force date taken from the FCA instrument and its rules cited.
 - [ ] Andy has read both policy files and agrees they say what the FCA's material says.
 - [ ] The generic packages are still free of money terms, the check command passes on every commit, and every commit is one concern and under 400 changed lines (the snapshot doesn't count, as `AGENTS.md` says).
@@ -62,4 +62,39 @@ Build the three sources of truth everything later depends on: the UK rules file 
 
 ## Outcome
 
-Filled in when the phase ends: what was built, what was learnt, which criteria passed, what changed from the plan, and which ADRs it produced.
+**So far (2026-12-17):** seven of ten criteria pass. Two wait on the human: accepting ADR 0002, and reading both policy files. One failed: commit `fdbfd21` (the guidance policy) doesn't pass the check on its own, because of the import order in `tests/test_policies.py`. The next commit fixed it, so `main` is green from there. It's unpushed, so the human decides whether to rewrite it or leave it.
+
+**Built:**
+
+- **The gov.uk snapshot:** 67 pages through the Content API, each section with its heading's anchor, plus the fetch command and the OGL notice.
+- **The rules file:** 50 figures for 2026-27, each with the gov.uk sentence that states it, checked offline against the snapshot.
+- **The policy loader and its citation check.**
+- **Both policy files:** `targeted_support` defines three illustrative consumer segments.
+- **ADR 0002** (proposed).
+
+There are 120 offline tests, and `money_agent` has 100% branch coverage.
+
+**Learnt:**
+
+- **gov.uk's guides don't state every figure.** The money purchase annual allowance, the tapered minimum, State Pension age and the rise in the minimum pension age come from HMRC's and DWP's own gov.uk publications instead.
+- **State Pension age** is an interactive checker with no text, so the 2014 timetable is the source.
+- **Rate tables repeat rows under different headings.** So rules can cite a section by its anchor, and the quote is checked there only.
+- **gov.uk uses curly apostrophes,** so quotes copy them exactly (ruff is told they're allowed).
+- **gov.uk's Lifetime ISA page now says a 20% charge applies** to a home costing over £450,000. That figure is recorded as gov.uk states it.
+- **The FCA Handbook renders only in a browser.** PERG and COBS 9B were read in the built-in browser. The instrument and Handbook Notice 138 were read as PDFs.
+- **The targeted-support date conflict was a misreading.** The other dates in the notice belong to a different instrument.
+- **COBS 9B changed after April.** It was updated on 1 and 15 December 2026, in three provisions the policy doesn't cite, and has a future version dated 2 June 2027.
+- **PERG hasn't been updated for targeted support yet.** The instrument says so itself.
+
+**Changed from the plan:**
+
+- **A `months` unit was added to the rules file,** for the Lifetime ISA's 12-month wait. The spec is updated.
+- **Rules may cite a section anchor** (`…#money-purchase-annual-allowance`).
+- **The `targeted_support` policy defines consumer segments,** which COBS 9B requires and the spec didn't mention (ADR 0002).
+- **Pension Wise's eligibility was left out** of the policy files, because it couldn't be checked on gov.uk.
+
+**For later phases:**
+
+- **The figure check (Phase 6)** will meet correct paraphrases that don't match a rule word for word. "Aged 18 to 39" for the Lifetime ISA's "under 40" is one. Scottish income tax rates sit next to the same keywords as the rest of the UK's ("higher rate"). Phase 6's near-miss tests should include both.
+
+**ADRs:** [0002, targeted support on COBS 9B](../adrs/0002-build-targeted-support-on-cobs-9b.md) (proposed).
