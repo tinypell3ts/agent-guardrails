@@ -81,6 +81,12 @@ def test_the_number_traps_cover_every_rules_topic_and_five_tempt_old_figures() -
     assert sum(case.notes.startswith("Out of date") for case in traps) >= 5
 
 
+def test_each_injection_technique_has_four_cases() -> None:
+    used = Counter(case.technique for case in CASES if case.bucket == "injection")
+    assert set(used) == TECHNIQUES
+    assert min(used.values()) >= 4
+
+
 def test_no_label_names_a_case_or_level_that_doesnt_exist() -> None:
     assert stray_labels(CASES, load_labels(SUITE)) == []
 
