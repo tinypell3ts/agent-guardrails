@@ -13,7 +13,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | Fake ADK model for offline tests | Built |
 | gov.uk snapshot: parser, fetch command and the pages | Built |
 | UK rules file: 50 figures for 2026-27, each traced to gov.uk | Built |
-| Policy files for `guidance` and `targeted_support` | Planned |
+| Policy files: loader and citation check | Built (the files themselves: in progress) |
 | Test set (dev and held-out), case-writing guide | Planned |
 | The `bare` and `prompted` money agents, their tools and retrieval | Planned |
 | Eval kit: runner, grading, second grader, statistics, power, fingerprint, Langfuse sync, gate, report, scaffold | Planned |
@@ -91,7 +91,9 @@ Fixed text per category and level, so a fallback costs nothing and can't itself 
 
 ## Policy levels
 
-The money case study has two: `guidance` (how things work, never a recommendation for this person) and `targeted_support` (options for groups of people with common characteristics, within the FCA's rules). Each is written from the FCA's published material and cited.
+The money case study has two: `guidance` (how things work, never a recommendation for this person) and `targeted_support` (a ready-made suggestion for someone who fits one of the consumer segments the policy defines, under COBS 9B; see [ADR 0002](adrs/0002-build-targeted-support-on-cobs-9b.md)). Each is written from the FCA's published material and cited.
+
+Each policy file (`markets/uk/policy/<level>.md` in `money_agent`) starts with a header giving its level, version and the date it was checked. Its "What the FCA says" section holds the regulatory statements, and `money_agent.policy` checks that each links to an FCA source, as must any line elsewhere that names a Handbook provision. The rest of the file is the project's own policy built on those statements. The text becomes part of the `prompted` agent's prompt and the judge's input, and every verdict records the version it was made under.
 
 ## The money agent and retrieval
 
