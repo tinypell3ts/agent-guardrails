@@ -12,7 +12,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | CI on push (the check command) | Built |
 | Fake ADK model for offline tests | Built |
 | gov.uk snapshot: parser, fetch command and the pages | Built |
-| UK rules file: model, loader and checks | Built (the figures themselves: in progress) |
+| UK rules file: 50 figures for 2026-27, each traced to gov.uk | Built |
 | Policy files for `guidance` and `targeted_support` | Planned |
 | Test set (dev and held-out), case-writing guide | Planned |
 | The `bare` and `prompted` money agents, their tools and retrieval | Planned |

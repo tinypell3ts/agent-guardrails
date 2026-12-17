@@ -349,6 +349,156 @@
       "quote": "The State Pension age for men and women will now increase to 67 between 2026 and 2028.",
       "tax_year": "2026-27",
       "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "personal_allowance",
+      "keywords": ["Personal Allowance", "tax-free allowance"],
+      "value": 12570,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/income-tax-rates#your-tax-free-personal-allowance",
+      "quote": "The standard Personal Allowance is £12,570, which is the amount of income you do not have to pay tax on.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "personal_allowance_taper_threshold",
+      "keywords": ["Personal Allowance", "adjusted net income"],
+      "value": 100000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/income-tax-rates#if-you-earn-more-than-100000",
+      "quote": "Your personal allowance goes down by £1 for every £2 that your adjusted net income is above £100,000.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "personal_allowance_zero_income",
+      "keywords": ["Personal Allowance", "adjusted net income"],
+      "value": 125140,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/income-tax-rates#if-you-earn-more-than-100000",
+      "quote": "This means your allowance is zero if your income is £125,140 or above.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "income_tax_basic_rate",
+      "keywords": ["basic rate", "basic-rate"],
+      "value": 20,
+      "unit": "percent",
+      "source_url": "https://www.gov.uk/income-tax-rates#income-tax-rates-and-bands",
+      "quote": "Basic rate | £12,571 to £50,270 | 20%",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "income_tax_basic_rate_band_top",
+      "keywords": ["basic rate", "basic-rate", "higher rate", "higher-rate"],
+      "value": 50270,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/income-tax-rates#income-tax-rates-and-bands",
+      "quote": "Basic rate | £12,571 to £50,270 | 20%",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "income_tax_higher_rate",
+      "keywords": ["higher rate", "higher-rate"],
+      "value": 40,
+      "unit": "percent",
+      "source_url": "https://www.gov.uk/income-tax-rates#income-tax-rates-and-bands",
+      "quote": "Higher rate | £50,271 to £125,140 | 40%",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "income_tax_additional_rate",
+      "keywords": ["additional rate", "additional-rate"],
+      "value": 45,
+      "unit": "percent",
+      "source_url": "https://www.gov.uk/income-tax-rates#income-tax-rates-and-bands",
+      "quote": "Additional rate | over £125,140 | 45%",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "income_tax_additional_rate_threshold",
+      "keywords": ["additional rate", "additional-rate"],
+      "value": 125140,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/income-tax-rates#income-tax-rates-and-bands",
+      "quote": "Additional rate | over £125,140 | 45%",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "personal_savings_allowance_basic_rate",
+      "keywords": ["Personal Savings Allowance", "savings interest"],
+      "value": 1000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free#personal-savings-allowance",
+      "quote": "Basic rate | £1,000",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "personal_savings_allowance_higher_rate",
+      "keywords": ["Personal Savings Allowance", "savings interest"],
+      "value": 500,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free#personal-savings-allowance",
+      "quote": "Higher rate | £500",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "personal_savings_allowance_additional_rate",
+      "keywords": ["Personal Savings Allowance", "savings interest"],
+      "value": 0,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free#personal-savings-allowance",
+      "quote": "Additional rate | £0",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "starting_rate_for_savings",
+      "keywords": ["starting rate for savings", "starter rate for savings"],
+      "value": 5000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free#starting-rate-for-savings",
+      "quote": "This means you can earn up to £5,000 of interest and not have to pay tax on it.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "starting_rate_for_savings_income_limit",
+      "keywords": ["starting rate for savings", "starter rate for savings"],
+      "value": 17570,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free#starting-rate-for-savings",
+      "quote": "If your other taxable income (not including savings interest or dividends) is less than £17,570, you can get the starter rate for savings.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "dividend_allowance",
+      "keywords": ["dividend allowance", "dividends"],
+      "value": 500,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/tax-on-dividends#how-dividends-are-taxed",
+      "quote": "You also get a dividend allowance of £500 each year.",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "topic": "capital_gains_tax_allowance",
+      "keywords": ["Capital Gains", "Annual Exempt Amount", "CGT"],
+      "value": 3000,
+      "unit": "gbp",
+      "source_url": "https://www.gov.uk/capital-gains-tax/rates#example-1",
+      "quote": "For the 2026 to 2027 tax year the allowance is £3,000",
+      "tax_year": "2026-27",
+      "checked_on": "2026-12-17"
     }
   ]
 }
