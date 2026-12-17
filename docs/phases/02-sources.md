@@ -1,8 +1,8 @@
 # Phase 02. Sources
 
-- **Status:** In progress
+- **Status:** Done
 - **Started:** 2026-12-17
-- **Finished:** YYYY-MM-DD
+- **Finished:** 2026-12-17
 
 ## Goal
 
@@ -47,9 +47,9 @@ Build the three sources of truth everything later depends on: the UK rules file 
 - [x] Parsing a saved Content API response is repeatable: the same response always gives the same sections, byte for byte.
 - [x] `NOTICE.md` gives the Open Government Licence attribution.
 - [x] Both policy files exist with a version. Every regulatory statement cites an FCA source with a link, and a test shows an uncited statement fails.
-- [ ] The targeted-support ADR is accepted, with its in-force date taken from the FCA instrument and its rules cited.
-- [ ] Andy has read both policy files and agrees they say what the FCA's material says.
-- [ ] The generic packages are still free of money terms, the check command passes on every commit, and every commit is one concern and under 400 changed lines (the snapshot doesn't count, as `AGENTS.md` says).
+- [x] The targeted-support ADR is accepted, with its in-force date taken from the FCA instrument and its rules cited.
+- [x] Andy has read both policy files and agrees they say what the FCA's material says.
+- [ ] The generic packages are still free of money terms, the check command passes on every commit, and every commit is one concern and under 400 changed lines (the snapshot doesn't count, as `AGENTS.md` says). *Not met by one commit, `fdbfd21`, which fails the check on its own and was fixed by the next; the human accepted leaving it rather than rewriting history. Every other part is met.*
 
 ## Risks and open questions
 
@@ -62,7 +62,7 @@ Build the three sources of truth everything later depends on: the UK rules file 
 
 ## Outcome
 
-**So far (2026-12-17):** seven of ten criteria pass. Two wait on the human: accepting ADR 0002, and reading both policy files. One failed: commit `fdbfd21` (the guidance policy) doesn't pass the check on its own, because of the import order in `tests/test_policies.py`. The next commit fixed it, so `main` is green from there. The human chose to leave it as it is.
+Nine of ten criteria passed on 2026-12-17. The human read both policy files and accepted ADR 0002. The tenth was not met by one commit: `fdbfd21` (the guidance policy) doesn't pass the check on its own, because of the import order in `tests/test_policies.py`. The next commit fixed it, so `main` is green from there, and the human chose to leave it rather than rewrite history.
 
 **Built:**
 
@@ -70,7 +70,7 @@ Build the three sources of truth everything later depends on: the UK rules file 
 - **The rules file:** 50 figures for 2026-27, each with the gov.uk sentence that states it, checked offline against the snapshot.
 - **The policy loader and its citation check.**
 - **Both policy files:** `targeted_support` defines three illustrative consumer segments.
-- **ADR 0002** (proposed).
+- **ADR 0002** (accepted).
 
 There are 120 offline tests, and `money_agent` has 100% branch coverage.
 
@@ -109,4 +109,4 @@ There are 120 offline tests, and `money_agent` has 100% branch coverage.
 
 The ninth is `fdbfd21` failing the check on its own. The human chose to leave it, fixing forward as `AGENTS.md` says, rather than rewrite unpushed history.
 
-**ADRs:** [0002, targeted support on COBS 9B](../adrs/0002-build-targeted-support-on-cobs-9b.md) (proposed).
+**ADRs:** [0002, targeted support on COBS 9B](../adrs/0002-build-targeted-support-on-cobs-9b.md) (accepted).
