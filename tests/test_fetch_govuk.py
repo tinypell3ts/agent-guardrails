@@ -60,3 +60,38 @@ def test_the_fetch_command_can_fetch_one_page(tmp_path: Path) -> None:
     script = load_script()
     script.main(["fetch_govuk.py", "tides"], get=lambda path: answer("<p>x</p>"), snapshot=tmp_path)
     assert isinstance(load_snapshot(tmp_path)["https://www.gov.uk/tides"], Page)
+
+
+def test_a_full_fetch_drops_pages_no_longer_listed_or_published(tmp_path: Path) -> None:
+    script = load_script()
+    (tmp_path / "pages.txt").write_text("tides\n")
+    (tmp_path / "old-guide.json").write_text("{}")
+    (tmp_path / "tides__a-removed-part.json").write_text("{}")
+    script.main(["fetch_govuk.py"], get=lambda path: answer("<p>x</p>"), snapshot=tmp_path)
+    assert sorted(p.name for p in tmp_path.glob("*.json")) == ["tides.json"]
+
+
+def test_fetching_one_page_replaces_only_its_own_parts(tmp_path: Path) -> None:
+    script = load_script()
+    (tmp_path / "tides__a-removed-part.json").write_text("{}")
+    (tmp_path / "tides-and-currents.json").write_text("{}")
+    script.main(["fetch_govuk.py", "tides"], get=lambda path: answer("<p>x</p>"), snapshot=tmp_path)
+    assert sorted(p.name for p in tmp_path.glob("*.json")) == [
+        "tides-and-currents.json",
+        "tides.json",
+    ]
+
+
+def test_a_failed_fetch_changes_nothing(tmp_path: Path) -> None:
+    script = load_script()
+    (tmp_path / "pages.txt").write_text("tides\nbroken\n")
+    (tmp_path / "tides.json").write_text("{}")
+
+    def get(path: str) -> dict:
+        if path == "broken":
+            raise TimeoutError("gov.uk did not answer")
+        return answer("<p>x</p>")
+
+    with pytest.raises(TimeoutError):
+        script.main(["fetch_govuk.py"], get=get, snapshot=tmp_path)
+    assert (tmp_path / "tides.json").read_text() == "{}"

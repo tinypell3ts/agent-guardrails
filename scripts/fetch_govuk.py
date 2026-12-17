@@ -1,7 +1,9 @@
 """Fetch gov.uk pages into the snapshot, through the GOV.UK Content API.
 
 Run by hand, never by the tests: the snapshot is fixed once fetched, and
-re-fetching is a deliberate change, committed like any other.
+re-fetching is a deliberate change, committed like any other. Everything is
+fetched before anything is written, and the pages fetched replace the old
+ones, so a page gov.uk has dropped doesn't linger.
 
     uv run python scripts/fetch_govuk.py            # every path in data/uk/govuk/pages.txt
     uv run python scripts/fetch_govuk.py lifetime-isa
@@ -17,7 +19,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
-from money_agent.govuk import API, pages_from_content, save
+from money_agent.govuk import API, Page, file_name, pages_from_content, save
 
 SNAPSHOT = Path(__file__).resolve().parent.parent / "data" / "uk" / "govuk"
 
@@ -35,6 +37,15 @@ def listed_paths(snapshot: Path) -> list[str]:
     return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
 
 
+def old_files(snapshot: Path, only: list[str] | None) -> list[Path]:
+    """The saved pages a fetch replaces: all of them, or only these paths' pages and parts."""
+    files = sorted(snapshot.glob("*.json"))
+    if only is None:
+        return files
+    stems = [file_name(f"/{path}").removesuffix(".json") for path in only]
+    return [f for f in files if any(f.stem == s or f.stem.startswith(f"{s}__") for s in stems)]
+
+
 def main(
     argv: list[str],
     get: Callable[[str], dict[str, Any]] = fetch,
@@ -43,9 +54,13 @@ def main(
 ) -> int:
     paths = argv[1:] or listed_paths(snapshot)
     fetched_on = today or date.today()
-    for path in paths:
-        for page in pages_from_content(get(path), fetched_on):
-            print(f"{page.url} -> {save(page, snapshot).name}")
+    pages: list[Page] = [
+        page for path in paths for page in pages_from_content(get(path), fetched_on)
+    ]
+    for old in old_files(snapshot, argv[1:] or None):
+        old.unlink(missing_ok=True)
+    for page in pages:
+        print(f"{page.url} -> {save(page, snapshot).name}")
     return 0
 
 
