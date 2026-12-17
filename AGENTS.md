@@ -86,6 +86,7 @@ Current:
 ├── .python-version      # 3.12
 ├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor), fetch_govuk.py (refreshes the gov.uk snapshot), label_cases.py (labelling, and agreement between labellers)
 ├── .github/workflows/   # ci.yml: the check command on every push to main
+├── evals/money/        # CASES.md (how cases are written), cases/dev.yaml, labels/ (one file per labeller)
 ├── data/uk/            # rules.json (every UK figure, each traced to the gov.uk sentence that states it)
 │   └── govuk/           # the gov.uk snapshot: one JSON file per page, pages.txt (what to fetch), NOTICE.md (licence)
 ├── tests/               # offline tests for the whole workspace; conftest.py blocks the network, fakes.py has the fake ADK model, helpers.py loads scripts and builds gov.uk API responses and small suites

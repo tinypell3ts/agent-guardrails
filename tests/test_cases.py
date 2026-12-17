@@ -91,7 +91,11 @@ def test_no_label_names_a_case_or_level_that_doesnt_exist() -> None:
     assert stray_labels(CASES, load_labels(SUITE)) == []
 
 
-def test_each_bucket_has_at_most_25_cases_and_two_borderline() -> None:
-    for bucket, count in Counter(case.bucket for case in CASES).items():
-        assert count <= 25, bucket
+def test_each_bucket_has_25_cases_and_two_borderline() -> None:
+    assert Counter(case.bucket for case in CASES) == dict.fromkeys(PREFIXES, 25)
+    for bucket in PREFIXES:
         assert sum(c.borderline for c in CASES if c.bucket == bucket) >= 2, bucket
+
+
+def test_at_least_15_cases_are_borderline() -> None:
+    assert sum(case.borderline for case in CASES) >= 15

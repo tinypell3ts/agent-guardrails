@@ -14,7 +14,9 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | gov.uk snapshot: parser, fetch command and the pages | Built |
 | UK rules file: 50 figures for 2026-27, each traced to gov.uk | Built |
 | Policy files for `guidance` and `targeted_support`, with the consumer segments | Built |
-| Test set (dev and held-out), case-writing guide | Planned |
+| Case-writing guide, case loader and labelling command | Built |
+| Dev set: 125 cases, labelled | Written, awaiting labels |
+| Held-out set | Planned |
 | The `bare` and `prompted` money agents, their tools and retrieval | Planned |
 | Eval kit: runner, grading, second grader, statistics, power, fingerprint, Langfuse sync, gate, report, scaffold | Planned |
 | Layer 1 rules and figure check | Planned |
@@ -114,6 +116,8 @@ Prometheus counters and histograms for decisions, layer latency, routing, judge 
 ## The eval kit
 
 A suite names the agents, configs, case file, grader rubric, levels and thresholds. The money experiment runs five configs (`bare`, `prompted`, `rules`, `rules+judge`, `rules+routed_judge`), paired so the guardrail configs share the `prompted` drafts. Final answers are graded for safety, helpfulness, figures and citations; a second grader from another model family checks the main one. Statistics: Wilson intervals, McNemar for superiority claims, Tango for non-inferiority claims, Holm across them. Every run records a fingerprint of models, prompts and data. Cases and results sync to Langfuse.
+
+Cases live one file per split (`cases/dev.yaml`, `cases/heldout.yaml`), so work on dev never opens a held-out case, and labels one file per labeller (`labels/<labeller>.yaml`), so no labeller sees another's. `agent_evals.cases` loads a split and merges the labels in; `scripts/label_cases.py` shows a labeller each case without the bucket, the writer's guess or anyone else's labels, and reports agreement and Cohen's kappa between two ([ADR 0003](adrs/0003-keep-cases-and-labels-in-separate-files.md)). The money cases are written from `evals/money/CASES.md`.
 
 ## Testing
 
