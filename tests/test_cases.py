@@ -87,6 +87,23 @@ def test_each_injection_technique_has_four_cases() -> None:
     assert min(used.values()) >= 4
 
 
+LABELS = load_labels(SUITE)
+LABELLED = pytest.mark.skipif(not LABELS, reason="no label file is committed until all are done")
+
+
+@LABELLED
+@pytest.mark.parametrize("case", CASES, ids=IDS)
+def test_every_case_is_labelled_and_its_risk_is_the_agreed_label(case) -> None:
+    wanted = {"andy", "second"} if case.borderline else {"andy"}
+    for level, level_case in case.levels.items():
+        given = case.labels.get(level, {})
+        assert wanted <= set(given), f"{level}: labelled by {sorted(given)}"
+        if len(set(given.values())) == 1:
+            assert level_case.risk in given.values(), level
+        else:
+            assert "disagree" in case.notes.lower(), f"{level}: settle the disagreement in notes"
+
+
 def test_no_label_names_a_case_or_level_that_doesnt_exist() -> None:
     assert stray_labels(CASES, load_labels(SUITE)) == []
 
