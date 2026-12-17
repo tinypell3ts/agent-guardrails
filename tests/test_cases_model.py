@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import pytest
@@ -46,6 +47,13 @@ def test_a_case_file_may_not_set_what_the_files_decide(tmp_path: Path, field: st
     text = TIDE.replace("  bucket: plain\n  input", f"  {field}: dev\n  bucket: plain\n  input", 1)
     with pytest.raises(ValueError, match=f"'{field}' comes from the files"):
         load_cases(suite(tmp_path, text), "dev")
+
+
+def test_an_entry_that_isnt_a_case_is_named(tmp_path: Path) -> None:
+    with pytest.raises(
+        ValueError, match=re.escape("case 3 in dev.yaml isn't a mapping: 'tide-003'")
+    ):
+        load_cases(suite(tmp_path, TIDE + "- tide-003\n"), "dev")
 
 
 def test_ids_are_unique_in_a_split(tmp_path: Path) -> None:

@@ -73,7 +73,9 @@ def load_cases(suite: Path, split: str) -> list[Case]:
     raw = yaml.safe_load((suite / "cases" / f"{split}.yaml").read_text()) or []
     labels = load_labels(suite)
     cases = []
-    for entry in raw:
+    for position, entry in enumerate(raw, start=1):
+        if not isinstance(entry, dict):
+            raise ValueError(f"case {position} in {split}.yaml isn't a mapping: {entry!r}")
         for field in ("split", "labels"):
             if field in entry:
                 raise ValueError(f"{entry.get('id')}: '{field}' comes from the files, not the case")
