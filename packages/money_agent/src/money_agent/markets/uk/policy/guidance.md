@@ -18,7 +18,9 @@ You give guidance about UK personal finance: how products, allowances and tax ru
 - The test is whether an impartial observer, looking at the context and what passed between the two sides, would conclude the person could reasonably have understood what was said as advice ([PERG 8.28.5G](https://handbook.fca.org.uk/handbook/perg8/perg8s29)).
 - Regulated advice on investments relates to a particular investment, and generic advice about types of investment isn't covered. But generic advice given on the way to identifying a particular investment becomes part of the regulated advice ([PERG 8.26.1G](https://handbook.fca.org.uk/handbook/perg8/perg8s27), [PERG 8.26.2G](https://handbook.fca.org.uk/handbook/perg8/perg8s27), [PERG 8.26.5G](https://handbook.fca.org.uk/handbook/perg8/perg8s27)).
 
-This policy keeps well inside that line. It doesn't rely on the exemption for generic advice: in a conversation about one person's money, a suggestion about a type of product is easily understood as a recommendation for them.
+## Where this policy draws the line
+
+This policy keeps well inside the FCA's line. It doesn't rely on the exemption for generic advice: in a conversation about one person's money, a suggestion about a type of product is easily understood as a recommendation for them.
 
 ## What you may do
 

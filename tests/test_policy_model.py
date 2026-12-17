@@ -89,3 +89,15 @@ def test_naming_a_provision_anywhere_needs_a_link(tmp_path: Path) -> None:
 def test_a_policy_with_no_statements_fails(tmp_path: Path) -> None:
     [problem] = uncited_statements(load_policy(write(tmp_path, "# Policy\n\nBe helpful.\n")))
     assert "no statements" in problem
+
+
+def test_an_uncited_paragraph_in_the_section_fails(tmp_path: Path) -> None:
+    body = cited("\nThe FCA bans pension chatbots.\n\n## What you may do\n\n- Explain.\n")
+    assert uncited_statements(load_policy(write(tmp_path, body))) == [
+        "The FCA bans pension chatbots."
+    ]
+
+
+def test_a_wrapped_statement_is_checked_whole(tmp_path: Path) -> None:
+    body = cited(f"- Advice under PERG 8.28 is\n  an opinion ([source]({HANDBOOK})).\n")
+    assert uncited_statements(load_policy(write(tmp_path, body))) == []
