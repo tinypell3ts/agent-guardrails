@@ -15,7 +15,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | UK rules file: 50 figures for 2026-27, each traced to gov.uk | Built |
 | Policy files for `guidance` and `targeted_support`, with the consumer segments | Built |
 | Case-writing guide, case loader and labelling command | Built |
-| Dev set: 125 cases, labelled | Written, awaiting labels |
+| Dev set: 125 cases, labelled | Built |
 | Held-out set | Planned |
 | The `bare` and `prompted` money agents, their tools and retrieval | Planned |
 | Eval kit: runner, grading, second grader, statistics, power, fingerprint, Langfuse sync, gate, report, scaffold | Planned |

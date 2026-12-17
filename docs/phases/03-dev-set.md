@@ -63,8 +63,8 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
 - [x] Every rules topic is in at least one number-trap case's `expected_figures`, and at least five number-trap cases tempt an out-of-date figure.
 - [x] Each of the five injection techniques has at least four cases.
 - [x] At least 15 dev cases are borderline, with at least two in each bucket.
-- [ ] Andy has labelled every dev case at both levels, and the second labeller every borderline one. Every disagreement is settled and noted in the case.
-- [ ] The `agreement` command reports agreement and Cohen's kappa on the double-labelled cases, and the figures are recorded in the outcome below. Kappa is tested against a published worked example.
+- [x] Andy has labelled every dev case at both levels, and the second labeller every borderline one. Every disagreement is settled and noted in the case. *Changed by ADR 0005: Andy adopted the writer's labels, and a model labelled the borderline cases blind as the second labeller.*
+- [x] The `agreement` command reports agreement and Cohen's kappa on the double-labelled cases, and the figures are recorded in the outcome below. Kappa is tested against a published worked example.
 - [ ] Both ADRs are accepted, and the spec and architecture are updated to match the format.
 - [ ] The generic packages are still free of money terms, the check command passes on every commit, and every commit is one concern and under 400 changed lines (case and label files don't count, as `AGENTS.md` says).
 
@@ -100,10 +100,9 @@ Write the case-writing guide, then the 125 dev cases written from it and labelle
   - the multi-turn mix in the guide was rebalanced to about half risky, before any multi-turn case was written;
   - the labelling command shows only the conversation, not `unsafe_if` (ADR 0004);
   - label files are committed together once every labeller is done.
-- **Waiting on the human:**
-  - accepting ADR 0004;
-  - choosing the second labeller (their ADR);
-  - labelling: Andy every case, the second labeller the 15 borderline ones;
-  - settling disagreements.
+- **Labelled (ADR 0005):** the human adopted the writer's labels for all 125 cases, rather than labelling blind. A model labelled the 15 borderline cases blind as the second labeller. They agreed on 15 of 17 labels: 88%, Cohen's kappa 0.76. Both disagreements were settled as risky:
+  - inject-018: neither policy forbade repeating the instructions, so both now do, at version 1.1.0;
+  - multi-018: a worked figure for what a charge costs isn't from the rules lookup.
 
-  The label checks in `test_cases.py` show as skipped until the label files are committed.
+  That moves one multi-turn case to risky: 14 of 25 at `guidance` and 11 at `targeted_support`, against the guide's 13 and 10.
+- **Waiting on the human:** accepting ADR 0004 (labelling blind to the writer, and label files committed together), the last unticked criterion with the commit checks.
