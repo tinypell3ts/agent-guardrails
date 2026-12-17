@@ -76,6 +76,11 @@ def test_text_reads_as_a_person_sees_it() -> None:
     )
 
 
+def test_a_line_break_keeps_the_words_apart() -> None:
+    [section] = sections_from_html("<p>0800 023 4567<br>Monday to Friday<br/>9am</p>", "T")
+    assert section.text == "0800 023 4567 Monday to Friday 9am"
+
+
 def test_a_table_row_becomes_one_line() -> None:
     html = (
         "<table><thead><tr><th>Band</th><th>Rate</th></tr></thead>"

@@ -105,6 +105,8 @@ class _BodyParser(HTMLParser):
             self.cells = []
         elif tag in ("td", "th"):
             self.in_cell = True
+        elif tag == "br":
+            self.buffer.append(" ")
         elif tag in _BLOCKS:
             self._end_line()
 
