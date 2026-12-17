@@ -62,6 +62,7 @@ def page(*sections: tuple[str | None, str]) -> dict[str, Page]:
         (25, "percent", "25%"),
         (55, "age", "55"),
         (35, "years", "35"),
+        (12, "months", "12"),
         ("6 April 2028", "date", "6 April 2028"),
     ],
 )

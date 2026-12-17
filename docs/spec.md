@@ -421,7 +421,7 @@ agent-guardrails/
 - Two tools:
   - `lookup_uk_rule(topic)` returns figures from `data/uk/rules.json`, each with its source URL. The agent quotes figures from this tool, not from memory.
   - `search_guidance(query)` returns the most relevant passages from the gov.uk snapshot, each with its URL, so the agent can explain how things work from the source and cite it.
-- Each entry in the rules file has `topic`, `keywords` (the phrases that mark a sentence as being about it), `value`, `unit` (`gbp`, `percent`, `age`, `years` or `date`), `source_url`, `quote` (the sentence on that gov.uk page that states the figure, copied exactly, so a test can check the figure against the saved page), `tax_year` and `checked_on`.
+- Each entry in the rules file has `topic`, `keywords` (the phrases that mark a sentence as being about it), `value`, `unit` (`gbp`, `percent`, `age`, `years`, `months` or `date`), `source_url`, `quote` (the sentence on that gov.uk page that states the figure, copied exactly, so a test can check the figure against the saved page), `tax_year` and `checked_on`.
 - Conversation within one session (for multi-turn cases), but no memory between sessions, no user accounts, no real data.
 
 ### Retrieval

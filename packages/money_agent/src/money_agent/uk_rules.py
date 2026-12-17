@@ -17,7 +17,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 
 from money_agent.govuk import GOVUK, Page, squash
 
-Unit = Literal["gbp", "percent", "age", "years", "date"]
+Unit = Literal["gbp", "percent", "age", "years", "months", "date"]
 TAX_YEAR = re.compile(r"^(\d{4})-(\d{2})$")
 
 
