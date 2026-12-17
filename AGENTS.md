@@ -93,7 +93,7 @@ Current:
 │   ├── agent_guardrails/   # generic guardrail library (empty so far)
 │   ├── guardrail_service/  # the checks as an HTTP service (empty so far)
 │   ├── agent_evals/        # generic evaluation kit (empty so far)
-│   └── money_agent/        # the UK money case study (empty so far)
+│   └── money_agent/        # the UK money case study: govuk.py (snapshot), uk_rules.py (rules file), policy.py, markets/uk/policy/ (one file per level)
 └── docs/
     ├── spec.md          # what we're building and why
     ├── architecture.md  # the design, and what's built
