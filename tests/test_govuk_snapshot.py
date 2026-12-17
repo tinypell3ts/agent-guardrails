@@ -43,6 +43,21 @@ def test_a_heading_starts_a_new_section() -> None:
     ]
 
 
+def test_each_section_records_its_headings_anchor() -> None:
+    html = "<p>Intro.</p><h2 id='high'>High tide</h2><p>x</p><h3>No id</h3><p>y</p>"
+    assert [s.anchor for s in sections_from_html(html, "T")] == [None, "high", None]
+
+
+def test_text_at_an_anchor_includes_the_sections_under_it() -> None:
+    html = "<h2 id='a'>A</h2><p>a</p><h3 id='a1'>A1</h3><p>a1</p><h2 id='b'>B</h2><p>b</p>"
+    [page] = pages_from_content(answer(html), DAY)
+    assert page.text_at("a") == "a\na1"
+    assert page.text_at("a1") == "a1"
+    assert page.text_at("b") == "b"
+    with pytest.raises(KeyError, match="#c"):
+        page.text_at("c")
+
+
 def test_a_new_h2_replaces_the_h3_under_the_old_one() -> None:
     html = "<h2>A</h2><h3>A1</h3><p>x</p><h2>B</h2><p>y</p>"
     assert [s.headings for s in sections_from_html(html, "T")] == [["T", "A", "A1"], ["T", "B"]]

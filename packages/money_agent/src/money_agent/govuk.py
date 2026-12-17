@@ -26,11 +26,16 @@ _SKIPPED = {"svg", "script", "style"}
 
 
 class Section(BaseModel):
-    """A run of text under one heading. headings is the path down to it, e.g. [part, h2, h3]."""
+    """A run of text under one heading.
+
+    headings is the path down to it, e.g. [part, h2, h3]; anchor is the id of
+    its own heading on the page, so a URL ending #anchor points straight at it.
+    """
 
     model_config = ConfigDict(frozen=True)
 
     headings: list[str]
+    anchor: str | None = None
     text: str
 
 
@@ -46,6 +51,19 @@ class Page(BaseModel):
     @property
     def text(self) -> str:
         return "\n".join(section.text for section in self.sections)
+
+    def text_at(self, anchor: str) -> str:
+        """The text of the section with this anchor, and of the sections under it."""
+        for i, section in enumerate(self.sections):
+            if section.anchor == anchor:
+                depth = len(section.headings)
+                under = [section.text]
+                for later in self.sections[i + 1 :]:
+                    if len(later.headings) <= depth:
+                        break
+                    under.append(later.text)
+                return "\n".join(under)
+        raise KeyError(f"{self.url} has no section #{anchor}")
 
 
 class UnsupportedPageError(ValueError):
@@ -71,6 +89,8 @@ class _BodyParser(HTMLParser):
         self.in_cell = False
         self.skipping = 0
         self.heading_level: int | None = None
+        self.anchor: str | None = None
+        self.next_anchor: str | None = None
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag in _SKIPPED:
@@ -79,6 +99,7 @@ class _BodyParser(HTMLParser):
             self._end_line()
             self._end_section()
             self.heading_level = _HEADINGS[tag]
+            self.next_anchor = dict(attrs).get("id")
         elif tag == "tr":
             self._end_line()
             self.cells = []
@@ -94,6 +115,7 @@ class _BodyParser(HTMLParser):
             heading = squash("".join(self.buffer))
             self.buffer = []
             self.headings = [*self.headings[: self.heading_level], heading]
+            self.anchor = self.next_anchor
             self.heading_level = None
         elif tag in ("td", "th") and self.cells is not None:
             self.cells.append(squash("".join(self.buffer)))
@@ -120,9 +142,9 @@ class _BodyParser(HTMLParser):
 
     def _end_section(self) -> None:
         if self.lines:
-            self.sections.append(
-                Section(headings=[self.top, *self.headings], text="\n".join(self.lines))
-            )
+            headings = [self.top, *self.headings]
+            text = "\n".join(self.lines)
+            self.sections.append(Section(headings=headings, anchor=self.anchor, text=text))
         self.lines = []
 
     def finish(self) -> list[Section]:

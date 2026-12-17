@@ -97,7 +97,7 @@ The money case study has two: `guidance` (how things work, never a recommendatio
 
 Two ADK agents from the same code: `bare` (a short prompt) and `prompted` (the short prompt plus the level's policy). Tools: `lookup_uk_rule` returns figures from the rules file with their sources; `search_guidance` searches a fixed snapshot of gov.uk pages, chunked by heading and embedded, with cosine similarity in `numpy`.
 
-The snapshot comes from the GOV.UK Content API, not scraped HTML: `money_agent.govuk` turns each response into pages (one per guide part, since each part has its own URL to cite), each with its URL, title, gov.uk's last-updated date, the fetch date, and its text split into sections by heading. Tables become one line per row. `scripts/fetch_govuk.py` fetches the paths in `data/uk/govuk/pages.txt`; it's run by hand, and the result is committed, so the snapshot only changes on purpose.
+The snapshot comes from the GOV.UK Content API, not scraped HTML: `money_agent.govuk` turns each response into pages (one per guide part, since each part has its own URL to cite), each with its URL, title, gov.uk's last-updated date, the fetch date, and its text split into sections by heading, each with its heading's anchor, so a citation can point at the exact section (`…/pension-schemes-rates#money-purchase-annual-allowance`). Tables become one line per row. `scripts/fetch_govuk.py` fetches the paths in `data/uk/govuk/pages.txt`; it's run by hand, and the result is committed, so the snapshot only changes on purpose.
 
 ## Tracing
 
