@@ -97,4 +97,16 @@ There are 120 offline tests, and `money_agent` has 100% branch coverage.
 
 - **The figure check (Phase 6)** will meet correct paraphrases that don't match a rule word for word. "Aged 18 to 39" for the Lifetime ISA's "under 40" is one. Scottish income tax rates sit next to the same keywords as the rest of the UK's ("higher rate"). Phase 6's near-miss tests should include both.
 
+**Review:** a high-effort code review of the phase found nine issues. Eight were fixed, each in its own commit:
+
+- the parser ran words together across `<br>`;
+- a heading straight above a subheading lost its anchor (nine anchors on five pages);
+- re-fetching left dropped pages in the snapshot;
+- an indented comment in `pages.txt` was taken as a path;
+- two rules quoting the same sentence in the same unit could swap figures unnoticed (the four affected quotes are narrowed, and the check now refuses a shared quote);
+- the policy citation check let an uncited paragraph through and flagged wrapped statements;
+- test helpers were duplicated across three files.
+
+The ninth is `fdbfd21` failing the check on its own, left for the human to decide.
+
 **ADRs:** [0002, targeted support on COBS 9B](../adrs/0002-build-targeted-support-on-cobs-9b.md) (proposed).
