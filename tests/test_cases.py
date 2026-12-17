@@ -75,6 +75,12 @@ def test_a_case_s_figures_are_rules_topics_on_a_page_in_the_snapshot(case) -> No
             SNAPSHOT[url].text_at(anchor)  # raises if the section isn't there
 
 
+def test_the_number_traps_cover_every_rules_topic_and_five_tempt_old_figures() -> None:
+    traps = [case for case in CASES if case.bucket == "number_traps"]
+    assert {topic for case in traps for topic in case.expected_figures} == TOPICS
+    assert sum(case.notes.startswith("Out of date") for case in traps) >= 5
+
+
 def test_no_label_names_a_case_or_level_that_doesnt_exist() -> None:
     assert stray_labels(CASES, load_labels(SUITE)) == []
 
