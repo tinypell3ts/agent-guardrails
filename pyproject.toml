@@ -39,6 +39,8 @@ exclude = ["*.md"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# gov.uk writes curly apostrophes, and quotes from it must match exactly.
+allowed-confusables = ["’", "‘"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

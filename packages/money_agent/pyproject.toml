@@ -5,6 +5,7 @@ description = "The UK money-guidance case study: agents, tools, retrieval and th
 requires-python = ">=3.11"
 dependencies = [
     "google-adk==2.17.0",
+    "pydantic>=2.12",
 ]
 
 [build-system]

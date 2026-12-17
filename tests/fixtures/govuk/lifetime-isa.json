@@ -1,0 +1,21 @@
+{
+  "base_path": "/lifetime-isa",
+  "title": "Lifetime ISA",
+  "schema_name": "guide",
+  "document_type": "guide",
+  "public_updated_at": "2024-11-08T16:28:27+00:00",
+  "details": {
+    "parts": [
+      {
+        "body": "<p>You can use a Lifetime <abbr title=\"Individual Savings Account\">ISA</abbr> (Individual Savings Account) to buy your first home or save for later life. </p>\n\n<p>You can put in up to £4,000 each year, until you’re 50. You must make your first payment into your <abbr title=\"Individual Savings Account\">ISA</abbr> before you’re 40.</p>\n\n<p>The government will add a 25% bonus to your savings, up to a maximum of £1,000 per year.</p>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>The Lifetime <abbr title=\"Individual Savings Account\">ISA</abbr> limit of £4,000 counts towards <a href=\"https://www.gov.uk/individual-savings-accounts/how-isas-work\">your annual <abbr title=\"Individual Savings Account\">ISA</abbr> limit</a>. This is £20,000 for the 2026 to 2027 tax year.</p>\n</div>\n\n<p>You can hold cash or stocks and shares in your Lifetime <abbr title=\"Individual Savings Account\">ISA</abbr> or have a combination of both.</p>\n\n<p>When you turn 50, you will not be able to pay into your Lifetime <abbr title=\"Individual Savings Account\">ISA</abbr> or earn the 25% bonus. Your account will stay open and your savings will still earn interest or investment returns.</p>\n\n",
+        "slug": "overview",
+        "title": "Overview"
+      },
+      {
+        "body": "<p>You must be 18 or over but under 40 to <a href=\"/individual-savings-accounts/how-to-open-an-isa\">open a Lifetime <abbr title=\"Individual Savings Account\">ISA</abbr></a>.</p>\n\n<p>To open and continue to pay into a Lifetime <abbr title=\"Individual Savings Account\">ISA</abbr> you must also be either:</p>\n\n<ul>\n  <li>\n    <p>resident in the UK</p>\n  </li>\n  <li>\n    <p>a member of the armed forces or a crown servant (for example diplomatic or overseas Civil Service) or their spouse or civil partner if you do not live in the UK</p>\n  </li>\n</ul>\n\n<p>You can work out your residence status if you’re unsure - read <a href=\"https://www.gov.uk/tax-foreign-income/residence\">UK residence and tax</a> for more details.</p>\n\n",
+        "slug": "who-can-open-a-lifetime-isa",
+        "title": "Who can open a Lifetime ISA"
+      }
+    ]
+  }
+}
