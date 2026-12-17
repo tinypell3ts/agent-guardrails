@@ -1,0 +1,10 @@
+[project]
+name = "money-agent"
+version = "0.0.0"
+description = "The UK money-guidance case study: agents, tools, retrieval and the UK bundle."
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"

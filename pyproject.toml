@@ -1,0 +1,49 @@
+[project]
+name = "agent-guardrails-workspace"
+version = "0.0.0"
+description = "The workspace root: ties the four packages together for development and tests."
+requires-python = ">=3.11"
+dependencies = [
+    "agent-guardrails",
+    "agent-evals",
+    "guardrail-service",
+    "money-agent",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+agent-guardrails = { workspace = true }
+agent-evals = { workspace = true }
+guardrail-service = { workspace = true }
+money-agent = { workspace = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.format]
+# Code samples inside Markdown docs are illustrations, not code to format.
+exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+
+[tool.coverage.run]
+branch = true
+source = ["agent_guardrails", "agent_evals", "guardrail_service", "money_agent"]

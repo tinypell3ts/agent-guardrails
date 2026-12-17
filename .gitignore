@@ -1,0 +1,23 @@
+# Secrets: .env.example is committed, .env never is
+.env
+.env.*
+!.env.example
+
+# Python and tools
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.json
+dist/
+build/
+
+# Eval results: only the latest summary is kept
+evals/results/*
+!evals/results/latest.md
+
+# macOS
+.DS_Store

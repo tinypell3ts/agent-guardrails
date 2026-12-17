@@ -1,0 +1,10 @@
+[project]
+name = "agent-evals"
+version = "0.0.0"
+description = "Evaluation kit for LLM agents: suites, grading, statistics and gates."
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"

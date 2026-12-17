@@ -80,8 +80,18 @@ Current:
 .
 ├── AGENTS.md            # this file (CLAUDE.md points here)
 ├── CLAUDE.md
+├── pyproject.toml       # the uv workspace root: its members, dev tools, ruff, pytest and coverage settings
+├── uv.lock
+├── .python-version      # 3.12
+├── packages/            # each with its own pyproject.toml and CHANGELOG.md, code under src/<name>/
+│   ├── agent_guardrails/   # generic guardrail library (empty so far)
+│   ├── guardrail_service/  # the checks as an HTTP service (empty so far)
+│   ├── agent_evals/        # generic evaluation kit (empty so far)
+│   └── money_agent/        # the UK money case study (empty so far)
 └── docs/
     ├── spec.md          # what we're building and why
+    ├── architecture.md  # the design, and what's built
+    ├── security.md      # the threat model
     ├── adrs/            # Architecture Decision Records (NNNN-title.md), from template.md
     └── phases/          # one file per phase (NN-title.md), from template.md
 ```
@@ -90,7 +100,11 @@ The full layout is in [the spec](docs/spec.md#repo-layout). Update this section 
 
 ## Commands
 
-None yet: the `uv` workspace and the check command land next, in the skeleton phase. Every command listed here must run.
+Every command listed here must run. `uv` runs everything; it fetches the Python in `.python-version` itself.
+
+```bash
+uv sync                # install the four packages (editable) and the dev tools into .venv
+```
 
 ## Conventions
 
