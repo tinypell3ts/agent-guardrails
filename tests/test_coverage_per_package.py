@@ -1,16 +1,11 @@
-import importlib.util
 import json
-import sys
 from pathlib import Path
 
 import pytest
 
-SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "coverage_per_package.py"
-spec = importlib.util.spec_from_file_location("coverage_per_package", SCRIPT)
-assert spec and spec.loader
-cpp = importlib.util.module_from_spec(spec)
-sys.modules[spec.name] = cpp  # dataclasses look their module up here
-spec.loader.exec_module(cpp)
+from tests.helpers import load_script
+
+cpp = load_script("coverage_per_package")
 
 PACKAGES = ["agent_evals", "agent_guardrails"]
 

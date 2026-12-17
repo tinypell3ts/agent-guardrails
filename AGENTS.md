@@ -88,7 +88,7 @@ Current:
 ├── .github/workflows/   # ci.yml: the check command on every push to main
 ├── data/uk/            # rules.json (every UK figure, each traced to the gov.uk sentence that states it)
 │   └── govuk/           # the gov.uk snapshot: one JSON file per page, pages.txt (what to fetch), NOTICE.md (licence)
-├── tests/               # offline tests for the whole workspace; conftest.py blocks the network, fakes.py has the fake ADK model
+├── tests/               # offline tests for the whole workspace; conftest.py blocks the network, fakes.py has the fake ADK model, helpers.py loads scripts and builds gov.uk API responses
 ├── packages/            # each with its own pyproject.toml and CHANGELOG.md, code under src/<name>/
 │   ├── agent_guardrails/   # generic guardrail library (empty so far)
 │   ├── guardrail_service/  # the checks as an HTTP service (empty so far)

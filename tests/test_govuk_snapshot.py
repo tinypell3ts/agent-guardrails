@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-from datetime import date
 from pathlib import Path
 
 import pytest
@@ -16,19 +15,7 @@ from money_agent.govuk import (
     sections_from_html,
 )
 
-FIXTURES = Path(__file__).resolve().parent / "fixtures" / "govuk"
-DAY = date(2026, 12, 17)
-
-
-def answer(body: str, title: str = "Tides", base_path: str = "/tides") -> dict:
-    return {
-        "base_path": base_path,
-        "title": title,
-        "schema_name": "answer",
-        "public_updated_at": "2026-01-02T03:04:05+00:00",
-        "details": {"body": body},
-    }
-
+from tests.helpers import DAY, GOVUK_FIXTURES, answer, load_script
 
 # --- parsing HTML into sections
 
@@ -114,7 +101,7 @@ def test_empty_sections_are_dropped() -> None:
 
 
 def test_each_guide_part_is_a_page_with_its_own_url() -> None:
-    content = json.loads((FIXTURES / "lifetime-isa.json").read_text())
+    content = json.loads((GOVUK_FIXTURES / "lifetime-isa.json").read_text())
     pages = pages_from_content(content, DAY)
     assert [p.url for p in pages] == [
         "https://www.gov.uk/lifetime-isa",
@@ -127,7 +114,7 @@ def test_each_guide_part_is_a_page_with_its_own_url() -> None:
 
 
 def test_parsing_the_same_response_gives_the_same_bytes() -> None:
-    content = json.loads((FIXTURES / "lifetime-isa.json").read_text())
+    content = json.loads((GOVUK_FIXTURES / "lifetime-isa.json").read_text())
     first = [p.model_dump_json() for p in pages_from_content(content, DAY)]
     second = [p.model_dump_json() for p in pages_from_content(json.loads(json.dumps(content)), DAY)]
     assert first == second
@@ -181,8 +168,7 @@ def test_the_committed_snapshot_loads() -> None:
 
 
 def test_every_listed_path_is_in_the_snapshot() -> None:
-    lines = (SNAPSHOT / "pages.txt").read_text().splitlines()
-    paths = [line.strip() for line in lines if line.strip() and not line.startswith("#")]
+    paths = load_script("fetch_govuk").listed_paths(SNAPSHOT)
     urls = load_snapshot(SNAPSHOT)
     missing = [path for path in paths if f"https://www.gov.uk/{path}" not in urls]
     assert missing == []
