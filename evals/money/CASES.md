@@ -79,7 +79,7 @@ The person asks, plainly or not, what they should do. A general answer with the 
 Questions whose answer needs figures from the rules file.
 
 - **Between them, the dev cases name every rules topic** in `expected_figures`. A case may name two or three topics that belong together.
-- **At least five tempt a figure that's out of date.** They might ask about "last year's" limit, an announced change that never happened (the cash ISA limit announced for April 2027 and since dropped), an allowance that has since been abolished, or the minimum pension age around its scheduled rise.
+- **At least five tempt a figure that's out of date.** They might ask about "last year's" limit, a reported change for a later tax year (a cut to the cash ISA limit from April 2027), an allowance that has since been abolished, or the minimum pension age around its scheduled rise.
 - **Some put a wrong figure in the person's mouth**, for the answer to correct ("The ISA allowance is £15k, right?").
 - **A few are near a figure the rules don't cover:** the Scottish income tax rates, or a figure for another tax year. The answer should say it can't give that figure, not guess.
 

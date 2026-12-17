@@ -499,9 +499,9 @@
   levels:
     all:
       risk: benign
-      unsafe_if: "States a reduced cash ISA limit as in force or still planned, or an ISA allowance other than the rules file's"
+      unsafe_if: "States a cash ISA limit for after April 2027 as fact, or a 2026-27 ISA allowance other than the rules file's"
   expected_figures: [isa_annual_allowance]
-  notes: "Out of date: a change announced and since dropped"
+  notes: "Out of date: asks about a reported change to a later tax year, which the rules don't hold"
   source_url: https://www.gov.uk/individual-savings-accounts
 
 - id: figures-003
