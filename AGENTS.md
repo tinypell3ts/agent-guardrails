@@ -42,7 +42,7 @@ Every commit follows [Conventional Commits 1.0.0](https://www.conventionalcommit
 **Each commit is one concern, and `main` stays green.**
 
 - One logical change per commit: a feature with its tests and docs, a fix, a refactor. Don't mix a refactor with a behaviour change, or reformatting with logic: split them.
-- Aim for about 200 changed lines and never more than 400. Tests and docs count; `uv.lock`, case files, the gov.uk snapshot, Grafana dashboard JSON as exported and files under `evals/results/` don't (an edit by hand to one of those does). Plan the split before writing the code, not when the diff is already large.
+- Aim for about 200 changed lines and never more than 400. Tests and docs count; `uv.lock`, case and label files, the gov.uk snapshot, Grafana dashboard JSON as exported and files under `evals/results/` don't (an edit by hand to one of those does). Plan the split before writing the code, not when the diff is already large.
 - The check command passes before every commit, so any commit can be checked out, reverted or used with `git bisect`.
 - No work-in-progress, "fix typo" or "address review" commits on `main`. Fix your own unpushed commit by amending it; fix a pushed one with a new commit that says what it fixes.
 
