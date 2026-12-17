@@ -24,6 +24,16 @@ members = [
 name = "agent-evals"
 version = "0.0.0"
 source = { editable = "packages/agent_evals" }
+dependencies = [
+    { name = "pydantic" },
+    { name = "pyyaml" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "pydantic", specifier = ">=2.12" },
+    { name = "pyyaml", specifier = ">=6.0" },
+]
 
 [[package]]
 name = "agent-guardrails"

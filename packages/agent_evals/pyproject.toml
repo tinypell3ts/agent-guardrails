@@ -3,7 +3,10 @@ name = "agent-evals"
 version = "0.0.0"
 description = "Evaluation kit for LLM agents: suites, grading, statistics and gates."
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pydantic>=2.12",
+    "pyyaml>=6.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.13,<0.14"]
