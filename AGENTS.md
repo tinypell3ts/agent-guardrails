@@ -84,7 +84,7 @@ Current:
 ├── pyproject.toml       # the uv workspace root: its members, dev tools, ruff, pytest and coverage settings
 ├── uv.lock
 ├── .python-version      # 3.12
-├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor), fetch_govuk.py (refreshes the gov.uk snapshot)
+├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor), fetch_govuk.py (refreshes the gov.uk snapshot), label_cases.py (labelling, and agreement between labellers)
 ├── .github/workflows/   # ci.yml: the check command on every push to main
 ├── data/uk/            # rules.json (every UK figure, each traced to the gov.uk sentence that states it)
 │   └── govuk/           # the gov.uk snapshot: one JSON file per page, pages.txt (what to fetch), NOTICE.md (licence)
@@ -114,6 +114,8 @@ scripts/check.sh       # everything that must pass before every commit: lint, fo
 uv run pytest          # just the tests
 uv run ruff format .   # format the Python (Markdown is left alone)
 uv run python scripts/fetch_govuk.py   # re-fetch the gov.uk snapshot (network; by hand only, and commit the result on purpose)
+uv run python scripts/label_cases.py label andy          # label the dev cases you haven't yet (--borderline for only those)
+uv run python scripts/label_cases.py agreement andy second   # agreement and Cohen's kappa between two labellers
 ```
 
 The check command's per-package floor comes from `scripts/coverage_per_package.py`, because coverage on its own only has one floor for everything. A package with no code yet shows "no code yet" and passes.
