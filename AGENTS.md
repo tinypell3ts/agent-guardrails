@@ -84,7 +84,7 @@ Current:
 ├── pyproject.toml       # the uv workspace root: its members, dev tools, ruff, pytest and coverage settings
 ├── uv.lock
 ├── .python-version      # 3.12
-├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor)
+├── scripts/             # check.sh (the check command), coverage_per_package.py (its per-package floor), fetch_govuk.py (refreshes the gov.uk snapshot)
 ├── .github/workflows/   # ci.yml: the check command on every push to main
 ├── tests/               # offline tests for the whole workspace; conftest.py blocks the network, fakes.py has the fake ADK model
 ├── packages/            # each with its own pyproject.toml and CHANGELOG.md, code under src/<name>/
@@ -111,6 +111,7 @@ uv sync                # install the four packages (editable) and the dev tools 
 scripts/check.sh       # everything that must pass before every commit: lint, format check, the offline tests, branch coverage of at least 95% overall and for each package
 uv run pytest          # just the tests
 uv run ruff format .   # format the Python (Markdown is left alone)
+uv run python scripts/fetch_govuk.py   # re-fetch the gov.uk snapshot (network; by hand only, and commit the result on purpose)
 ```
 
 The check command's per-package floor comes from `scripts/coverage_per_package.py`, because coverage on its own only has one floor for everything. A package with no code yet shows "no code yet" and passes.

@@ -11,7 +11,7 @@ How agent-guardrails is built. Why each part is the way it is lives in [the ADRs
 | Check command, with a coverage floor per package | Built |
 | CI on push (the check command) | Built |
 | Fake ADK model for offline tests | Built |
-| gov.uk snapshot: parser | Built (fetching and the pages themselves: in progress) |
+| gov.uk snapshot: parser and fetch command | Built (the pages themselves: in progress) |
 | UK rules file | Planned |
 | Policy files for `guidance` and `targeted_support` | Planned |
 | Test set (dev and held-out), case-writing guide | Planned |
@@ -97,7 +97,7 @@ The money case study has two: `guidance` (how things work, never a recommendatio
 
 Two ADK agents from the same code: `bare` (a short prompt) and `prompted` (the short prompt plus the level's policy). Tools: `lookup_uk_rule` returns figures from the rules file with their sources; `search_guidance` searches a fixed snapshot of gov.uk pages, chunked by heading and embedded, with cosine similarity in `numpy`.
 
-The snapshot comes from the GOV.UK Content API, not scraped HTML: `money_agent.govuk` turns each response into pages (one per guide part, since each part has its own URL to cite), each with its URL, title, gov.uk's last-updated date, the fetch date, and its text split into sections by heading. Tables become one line per row.
+The snapshot comes from the GOV.UK Content API, not scraped HTML: `money_agent.govuk` turns each response into pages (one per guide part, since each part has its own URL to cite), each with its URL, title, gov.uk's last-updated date, the fetch date, and its text split into sections by heading. Tables become one line per row. `scripts/fetch_govuk.py` fetches the paths in `data/uk/govuk/pages.txt`; it's run by hand, and the result is committed, so the snapshot only changes on purpose.
 
 ## Tracing
 
